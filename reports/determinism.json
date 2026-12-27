@@ -1,0 +1,34 @@
+{
+  "all_identical": true,
+  "files": {
+    "cited.json": {
+      "identical": true,
+      "sha256_run1": "7f853b1f1cabf0bd0108625b639c50e2e66cf1a82056f13a7981da69835afbb9",
+      "sha256_run2": "7f853b1f1cabf0bd0108625b639c50e2e66cf1a82056f13a7981da69835afbb9"
+    },
+    "controls.json": {
+      "identical": true,
+      "sha256_run1": "9fb460aa51cf9838a5fa38a120ae817195656ec055a9c5428131c6e67c99dd8a",
+      "sha256_run2": "9fb460aa51cf9838a5fa38a120ae817195656ec055a9c5428131c6e67c99dd8a"
+    },
+    "mutations.json": {
+      "identical": true,
+      "sha256_run1": "dfaaaad43b828b314bd1b9aae81837cf47f53dafb1674ee27e5d3420157ce3ef",
+      "sha256_run2": "dfaaaad43b828b314bd1b9aae81837cf47f53dafb1674ee27e5d3420157ce3ef"
+    },
+    "patch_eval.json": {
+      "identical": true,
+      "sha256_run1": "e1c6f97a26e699352d863eee97d05ab7174038e4423bf40b4faffe279b55eb4f",
+      "sha256_run2": "e1c6f97a26e699352d863eee97d05ab7174038e4423bf40b4faffe279b55eb4f"
+    },
+    "scan.json": {
+      "identical": true,
+      "sha256_run1": "02881350363c2afe28a2133600814e3cea7952cd91418a88ef26ce8aa43b9347",
+      "sha256_run2": "02881350363c2afe28a2133600814e3cea7952cd91418a88ef26ce8aa43b9347"
+    }
+  },
+  "note": "Run 2 reuses the pinned fixture files from run 1 but reruns every container scan independently.",
+  "run1_elapsed_seconds": 773.7,
+  "run2_elapsed_seconds": 636.7,
+  "schema": 1
+}

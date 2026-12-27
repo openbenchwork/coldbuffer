@@ -1,0 +1,139 @@
+{
+  "reproduced": 4,
+  "results": [
+    {
+      "checkpoint_bytes": 144149,
+      "cited_failure": "transformers #43950: pre-fix remote-code commit returns corrupted non-persistent buffers (position_ids, rotary inv_freq/cos/sin) after from_pretrained under Transformers 5",
+      "code_repos": [
+        {
+          "repo": "Alibaba-NLP/new-impl",
+          "revision": "40ced75c3017eb27626c9d4ea981bde21a2662f4"
+        }
+      ],
+      "config_shim": null,
+      "definitive": true,
+      "fixture_name": "gte-multilingual-base",
+      "id": "gte-multilingual-base",
+      "mismatch_count": 4,
+      "mismatch_names": [
+        "embeddings.position_ids",
+        "embeddings.rotary_emb.cos_cached",
+        "embeddings.rotary_emb.inv_freq",
+        "embeddings.rotary_emb.sin_cached"
+      ],
+      "missing_api": null,
+      "missing_module": null,
+      "non_persistent_buffers": 4,
+      "notes": "Pin is the last main commit before 6dde5e2e converted the model repo to native Transformers config (which removed auto_map). Cross-repo code Alibaba-NLP/new-impl is pinned at 40ced75c.",
+      "observed": "outcome=corrupted_buffers, mismatched=['embeddings.position_ids', 'embeddings.rotary_emb.cos_cached', 'embeddings.rotary_emb.inv_freq', 'embeddings.rotary_emb.sin_cached']",
+      "outcome": "corrupted_buffers",
+      "patch_bytes": 46954,
+      "pinned_code_revisions": {
+        "Alibaba-NLP/new-impl": "40ced75c3017eb27626c9d4ea981bde21a2662f4"
+      },
+      "repo": "Alibaba-NLP/gte-multilingual-base",
+      "reproduced": true,
+      "revision": "9bbca17d9273fd0d03d5725c7a4b0f6b45142062",
+      "stage": "done"
+    },
+    {
+      "checkpoint_bytes": 163759,
+      "cited_failure": "GPTQModel #5311: legacy EXAONE-3.0 remote code overrides _init_weights without refilling non-persistent rotary inv_freq, leaving uninitialized buffers after Transformers 5 load",
+      "code_repos": [],
+      "config_shim": null,
+      "definitive": true,
+      "fixture_name": "EXAONE-3.0",
+      "id": "EXAONE-3.0",
+      "mismatch_count": 2,
+      "mismatch_names": [
+        "transformer.h.0.attn.attention.rotary.inv_freq",
+        "transformer.rotary.inv_freq"
+      ],
+      "missing_api": null,
+      "missing_module": null,
+      "non_persistent_buffers": 2,
+      "notes": "LGAI-EXAONE/EXAONE-3.0-7.8B-Instruct is gated (HTTP 401 without a token); this ungated ModelCloud mirror ships the same EXAONE-3.0 remote-code class files. Quantization config is stripped from the shrunken config so the dense torch class is exercised.",
+      "observed": "outcome=corrupted_buffers, mismatched=['transformer.h.0.attn.attention.rotary.inv_freq', 'transformer.rotary.inv_freq']",
+      "outcome": "corrupted_buffers",
+      "patch_bytes": 3169,
+      "pinned_code_revisions": {},
+      "repo": "ModelCloud/EXAONE-3.0-7.8B-Instruct-gptq-4bit",
+      "reproduced": true,
+      "revision": "d0fb2f780279089238cdfedbcd0fb48bbca38cbf",
+      "stage": "done"
+    },
+    {
+      "checkpoint_bytes": null,
+      "cited_failure": "Unsloth #11609: Transformers 5 leaves Ling-2.6-flash linear-attention decay slopes and rotary inv_freq uncomputed (58 buffers in full model)",
+      "code_repos": [],
+      "config_shim": null,
+      "definitive": false,
+      "fixture_name": "Ling-2.6-flash",
+      "id": "Ling-2.6-flash",
+      "mismatch_count": null,
+      "mismatch_names": [],
+      "missing_api": null,
+      "missing_module": "fla",
+      "non_persistent_buffers": null,
+      "notes": "At this pinned commit the remote modeling file imports the removed transformers symbol is_torch_fx_available and the optional fla package before model construction; the cited buffer corruption is not reached in this CPU/no-network environment and is counted as not reproduced unless corrupted_buffers is observed.",
+      "observed": "outcome=missing_dependency, error=ImportError, missing_module=fla, missing_api=None",
+      "outcome": "missing_dependency",
+      "patch_bytes": null,
+      "pinned_code_revisions": {},
+      "repo": "inclusionAI/Ling-2.6-flash",
+      "reproduced": false,
+      "revision": "89f8441a870241ea8c36959b629393045d565e0e",
+      "stage": "construct"
+    },
+    {
+      "checkpoint_bytes": 161779,
+      "cited_failure": "InternLM2 remote code leaves non-persistent rotary inv_freq uninitialized after Transformers 5 load (also referenced in GPTQModel #10612 for nested InternLM2 rotary buffers)",
+      "code_repos": [],
+      "config_shim": "rope_scaling_identity",
+      "definitive": true,
+      "fixture_name": "internlm2",
+      "id": "internlm2",
+      "mismatch_count": 1,
+      "mismatch_names": [
+        "model.layers.0.attention.rotary_emb.inv_freq"
+      ],
+      "missing_api": null,
+      "missing_module": null,
+      "non_persistent_buffers": 1,
+      "notes": "This 4.x-era config has rope_scaling=null and hits a Transformers 5 rope_scaling normalization KeyError ('type') in its legacy _init_rope. The scanner retries once with an identity rope_scaling={type: linear, factor: 1.0} shim (recorded as config_shim=rope_scaling_identity) to reach buffer comparison.",
+      "observed": "outcome=corrupted_buffers, mismatched=['model.layers.0.attention.rotary_emb.inv_freq'], config_shim=rope_scaling_identity",
+      "outcome": "corrupted_buffers",
+      "patch_bytes": 3089,
+      "pinned_code_revisions": {},
+      "repo": "internlm/internlm2-7b",
+      "reproduced": true,
+      "revision": "8fbef1b948aa2f021030c942308f123e9ffe58bf",
+      "stage": "done"
+    },
+    {
+      "checkpoint_bytes": null,
+      "cited_failure": "transformers #44561: deepseek-moe remote modeling imports removed transformers.utils.import_utils.is_torch_fx_available and fails at import on Transformers 5",
+      "code_repos": [],
+      "config_shim": null,
+      "definitive": true,
+      "fixture_name": "deepseek-moe-import",
+      "id": "deepseek-moe-import",
+      "mismatch_count": null,
+      "mismatch_names": [],
+      "missing_api": "is_torch_fx_available",
+      "missing_module": "transformers.utils.import_utils",
+      "non_persistent_buffers": null,
+      "notes": "Expected removed-API import failure at class import time, not buffer corruption.",
+      "observed": "outcome=removed_api_import_error, missing_api=is_torch_fx_available, missing_module=transformers.utils.import_utils",
+      "outcome": "removed_api_import_error",
+      "patch_bytes": null,
+      "pinned_code_revisions": {},
+      "repo": "deepseek-ai/deepseek-moe-16b-base",
+      "reproduced": true,
+      "revision": "521d2bc4fb69a3f3ae565310fcc3b65f97af2580",
+      "stage": "construct"
+    }
+  ],
+  "schema": 1,
+  "total": 5
+}

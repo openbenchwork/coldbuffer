@@ -1,0 +1,236 @@
+{
+  "all_success_passed": true,
+  "criteria": [
+    {
+      "description": ">=300 Hub repos attempted at pinned commits, >=180 definitive verdicts; zero weight files fetched; fixtures <=5 MB",
+      "id": "S1",
+      "observed": {
+        "affected": 136,
+        "attempted": 590,
+        "checked_in_fixtures_bytes": 19911,
+        "clean": 100,
+        "corrupted": 40,
+        "definitive": 236,
+        "download_disallowed_extension_entries": 0,
+        "download_entries": 3479,
+        "download_weight_files_fetched": 0,
+        "fixtures_limit_bytes": 5242880,
+        "max_scan_checkpoint_bytes": 4604919,
+        "oversized_fixture_rejections": 31,
+        "removed_api": 96,
+        "skipped": 10
+      },
+      "passed": true,
+      "threshold": "attempted>=300, definitive>=180, weight_files_fetched==0, all downloads in {.json,.py}, fixtures<=5242880 bytes, max tiny checkpoint<=5242880 bytes"
+    },
+    {
+      "description": ">=3 of 5 cited failures reproduced (gte-multilingual-base pre-fix commit, EXAONE-3.0, Ling-2.6-flash, internlm2, deepseek-moe import error)",
+      "id": "S2",
+      "observed": {
+        "reproduced": 4,
+        "reproduced_ids": [
+          "gte-multilingual-base",
+          "EXAONE-3.0",
+          "internlm2",
+          "deepseek-moe-import"
+        ],
+        "results": [
+          {
+            "config_shim": null,
+            "id": "gte-multilingual-base",
+            "observed": "outcome=corrupted_buffers, mismatched=['embeddings.position_ids', 'embeddings.rotary_emb.cos_cached', 'embeddings.rotary_emb.inv_freq', 'embeddings.rotary_emb.sin_cached']",
+            "outcome": "corrupted_buffers",
+            "reproduced": true
+          },
+          {
+            "config_shim": null,
+            "id": "EXAONE-3.0",
+            "observed": "outcome=corrupted_buffers, mismatched=['transformer.h.0.attn.attention.rotary.inv_freq', 'transformer.rotary.inv_freq']",
+            "outcome": "corrupted_buffers",
+            "reproduced": true
+          },
+          {
+            "config_shim": null,
+            "id": "Ling-2.6-flash",
+            "observed": "outcome=missing_dependency, error=ImportError, missing_module=fla, missing_api=None",
+            "outcome": "missing_dependency",
+            "reproduced": false
+          },
+          {
+            "config_shim": "rope_scaling_identity",
+            "id": "internlm2",
+            "observed": "outcome=corrupted_buffers, mismatched=['model.layers.0.attention.rotary_emb.inv_freq'], config_shim=rope_scaling_identity",
+            "outcome": "corrupted_buffers",
+            "reproduced": true
+          },
+          {
+            "config_shim": null,
+            "id": "deepseek-moe-import",
+            "observed": "outcome=removed_api_import_error, missing_api=is_torch_fx_available, missing_module=transformers.utils.import_utils",
+            "outcome": "removed_api_import_error",
+            "reproduced": true
+          }
+        ],
+        "total": 5
+      },
+      "passed": true,
+      "threshold": "reproduced >= 3 of 5"
+    },
+    {
+      "description": "<=2% false positives on >=50 native architectures",
+      "id": "S3",
+      "observed": {
+        "attempted": 75,
+        "flagged": 0,
+        "flagged_architectures": [],
+        "fp_rate": 0.0,
+        "native_architectures_scanned": 62
+      },
+      "passed": true,
+      "threshold": "native_architectures_scanned>=50 and fp_rate<=0.02"
+    },
+    {
+      "description": ">=95% recall on >=100 injected buffer faults",
+      "id": "S4",
+      "observed": {
+        "clean_synthetic_controls": 12,
+        "clean_synthetic_ok": 12,
+        "detected": 108,
+        "injected_faults": 108,
+        "recall": 1.0
+      },
+      "passed": true,
+      "threshold": "injected_faults>=100 and recall>=0.95"
+    },
+    {
+      "description": "generated patch fixes >=80% of corrupted cases, buffers bitwise equal",
+      "id": "S5",
+      "observed": {
+        "bitwise_equal_fixed": 41,
+        "corrupted_cases": 43,
+        "corrupted_source_cited": 3,
+        "corrupted_source_scan": 40,
+        "fix_rate": 0.9534883720930233,
+        "fixed": 41
+      },
+      "passed": true,
+      "threshold": "corrupted_cases>=1 and fixed/corrupted_cases>=0.80 and every fixed case has buffers_bitwise_equal=true"
+    },
+    {
+      "description": "two runs give identical reports",
+      "id": "S6",
+      "observed": {
+        "all_identical": true,
+        "checked_in_hash_mismatches": [],
+        "files": {
+          "cited.json": {
+            "identical": true,
+            "sha256_run1": "7f853b1f1cabf0bd0108625b639c50e2e66cf1a82056f13a7981da69835afbb9",
+            "sha256_run2": "7f853b1f1cabf0bd0108625b639c50e2e66cf1a82056f13a7981da69835afbb9"
+          },
+          "controls.json": {
+            "identical": true,
+            "sha256_run1": "9fb460aa51cf9838a5fa38a120ae817195656ec055a9c5428131c6e67c99dd8a",
+            "sha256_run2": "9fb460aa51cf9838a5fa38a120ae817195656ec055a9c5428131c6e67c99dd8a"
+          },
+          "mutations.json": {
+            "identical": true,
+            "sha256_run1": "dfaaaad43b828b314bd1b9aae81837cf47f53dafb1674ee27e5d3420157ce3ef",
+            "sha256_run2": "dfaaaad43b828b314bd1b9aae81837cf47f53dafb1674ee27e5d3420157ce3ef"
+          },
+          "patch_eval.json": {
+            "identical": true,
+            "sha256_run1": "e1c6f97a26e699352d863eee97d05ab7174038e4423bf40b4faffe279b55eb4f",
+            "sha256_run2": "e1c6f97a26e699352d863eee97d05ab7174038e4423bf40b4faffe279b55eb4f"
+          },
+          "scan.json": {
+            "identical": true,
+            "sha256_run1": "02881350363c2afe28a2133600814e3cea7952cd91418a88ef26ce8aa43b9347",
+            "sha256_run2": "02881350363c2afe28a2133600814e3cea7952cd91418a88ef26ce8aa43b9347"
+          }
+        },
+        "files_identical": 5,
+        "files_total": 5
+      },
+      "passed": true,
+      "threshold": "determinism.all_identical==true, every report file has identical sha256 across both runs, and run1 hashes match checked-in reports"
+    }
+  ],
+  "gate_passed": true,
+  "kill_criteria": [
+    {
+      "description": "<10 affected repos beyond cited",
+      "id": "K1",
+      "observed": {
+        "affected_beyond_cited": 135,
+        "corrupted_buffers_beyond_cited": 39,
+        "removed_api_beyond_cited": 96,
+        "repos_corrupted_beyond_cited": [
+          "Edge0/Audio8-ASR-0.1B",
+          "KBlueLeaf/TIPO-v2.1-1B-A200M",
+          "Maple728/TimeMoE-50M",
+          "Nanbeige/Nanbeige4.2-3B",
+          "OpenMOSS-Team/MOSS-TTS-Local-Transformer-v1.5",
+          "Qwen/Qwen2.5-Math-PRM-7B",
+          "Qwen/Qwen2.5-Math-RM-72B",
+          "baichuan-inc/Baichuan-7B",
+          "bespokelabs/Bespoke-MiniCheck-7B",
+          "bosonai/higgs-audio-v3-8b-stt",
+          "bosonai/higgs-audio-v3-stt",
+          "chujiezheng/internlm2-chat-20b-ExPO",
+          "chujiezheng/internlm2-chat-7b-ExPO",
+          "dangvantuan/vietnamese-document-embedding",
+          "dots-studio/dots.ocr",
+          "explosion-testing/falcon-test",
+          "internlm/internlm-chat-7b",
+          "internlm/internlm2-1_8b-reward",
+          "internlm/internlm2-20b",
+          "internlm/internlm2-base-20b",
+          "internlm/internlm2-base-7b",
+          "internlm/internlm2-chat-20b",
+          "internlm/internlm2-chat-7b",
+          "internlm/internlm2_5-7b-chat",
+          "optimum-intel-internal-testing/tiny-random-aquilachat",
+          "optimum-intel-internal-testing/tiny-random-exaone",
+          "optimum-intel-internal-testing/tiny-random-internlm",
+          "optimum-intel-internal-testing/tiny-random-internlm2",
+          "optimum-intel-internal-testing/tiny-random-xverse",
+          "pfnet/plamo-embedding-1b",
+          "qnguyen3/nanoLLaVA",
+          "thuml/sundial-base-128m",
+          "tiiuae/falcon-40b",
+          "tiiuae/falcon-7b",
+          "tiiuae/falcon-7b-instruct",
+          "vilsonrodrigues/falcon-7b-instruct-sharded",
+          "vllm-sr/d3-flash",
+          "vllm-sr/d3-mini",
+          "zenosai/MonkeyOCRv2-B-Parsing"
+        ]
+      },
+      "triggered": false
+    },
+    {
+      "description": "<3 cited failures reproduce",
+      "id": "K2",
+      "observed": {
+        "reproduced": 4,
+        "required": 3
+      },
+      "triggered": false
+    },
+    {
+      "description": "false positives >5%",
+      "id": "K3",
+      "observed": {
+        "flagged": 0,
+        "fp_rate": 0.0,
+        "native_architectures_scanned": 62,
+        "threshold": 0.05
+      },
+      "triggered": false
+    }
+  ],
+  "kill_triggered": false,
+  "project": "coldbuffer",
+  "schema": 1
+}

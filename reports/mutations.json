@@ -1,0 +1,3094 @@
+{
+  "clean_synthetic_controls": 12,
+  "clean_synthetic_ok": 12,
+  "detected": 108,
+  "injected_faults": 108,
+  "recall": 1.0,
+  "results": [
+    {
+      "buffer_kinds": [
+        "inv_freq"
+      ],
+      "clean_ok": true,
+      "definitive": true,
+      "detected": false,
+      "error_class": null,
+      "error_message": null,
+      "expected_corrupted": false,
+      "fault_mode": "clean",
+      "hidden_size": 16,
+      "id": "clean-01",
+      "mismatch_count": 0,
+      "mismatch_names": [],
+      "non_persistent_buffers": 9,
+      "num_hidden_layers": 2,
+      "outcome": "clean",
+      "variant": "flat"
+    },
+    {
+      "buffer_kinds": [
+        "position_ids"
+      ],
+      "clean_ok": true,
+      "definitive": true,
+      "detected": false,
+      "error_class": null,
+      "error_message": null,
+      "expected_corrupted": false,
+      "fault_mode": "clean",
+      "hidden_size": 16,
+      "id": "clean-02",
+      "mismatch_count": 0,
+      "mismatch_names": [],
+      "non_persistent_buffers": 2,
+      "num_hidden_layers": 2,
+      "outcome": "clean",
+      "variant": "nested"
+    },
+    {
+      "buffer_kinds": [
+        "inv_freq",
+        "position_ids",
+        "decay"
+      ],
+      "clean_ok": true,
+      "definitive": true,
+      "detected": false,
+      "error_class": null,
+      "error_message": null,
+      "expected_corrupted": false,
+      "fault_mode": "clean",
+      "hidden_size": 16,
+      "id": "clean-03",
+      "mismatch_count": 0,
+      "mismatch_names": [],
+      "non_persistent_buffers": 5,
+      "num_hidden_layers": 2,
+      "outcome": "clean",
+      "variant": "single"
+    },
+    {
+      "buffer_kinds": [
+        "inv_freq",
+        "mask",
+        "ints",
+        "constant"
+      ],
+      "clean_ok": true,
+      "definitive": true,
+      "detected": false,
+      "error_class": null,
+      "error_message": null,
+      "expected_corrupted": false,
+      "fault_mode": "clean",
+      "hidden_size": 16,
+      "id": "clean-04",
+      "mismatch_count": 0,
+      "mismatch_names": [],
+      "non_persistent_buffers": 12,
+      "num_hidden_layers": 2,
+      "outcome": "clean",
+      "variant": "dual"
+    },
+    {
+      "buffer_kinds": [
+        "inv_freq"
+      ],
+      "clean_ok": true,
+      "definitive": true,
+      "detected": false,
+      "error_class": null,
+      "error_message": null,
+      "expected_corrupted": false,
+      "fault_mode": "clean",
+      "hidden_size": 16,
+      "id": "clean-05",
+      "mismatch_count": 0,
+      "mismatch_names": [],
+      "non_persistent_buffers": 9,
+      "num_hidden_layers": 2,
+      "outcome": "clean",
+      "variant": "flat"
+    },
+    {
+      "buffer_kinds": [
+        "position_ids"
+      ],
+      "clean_ok": true,
+      "definitive": true,
+      "detected": false,
+      "error_class": null,
+      "error_message": null,
+      "expected_corrupted": false,
+      "fault_mode": "clean",
+      "hidden_size": 16,
+      "id": "clean-06",
+      "mismatch_count": 0,
+      "mismatch_names": [],
+      "non_persistent_buffers": 2,
+      "num_hidden_layers": 2,
+      "outcome": "clean",
+      "variant": "nested"
+    },
+    {
+      "buffer_kinds": [
+        "inv_freq",
+        "position_ids",
+        "decay"
+      ],
+      "clean_ok": true,
+      "definitive": true,
+      "detected": false,
+      "error_class": null,
+      "error_message": null,
+      "expected_corrupted": false,
+      "fault_mode": "clean",
+      "hidden_size": 16,
+      "id": "clean-07",
+      "mismatch_count": 0,
+      "mismatch_names": [],
+      "non_persistent_buffers": 5,
+      "num_hidden_layers": 2,
+      "outcome": "clean",
+      "variant": "single"
+    },
+    {
+      "buffer_kinds": [
+        "inv_freq",
+        "mask",
+        "ints",
+        "constant"
+      ],
+      "clean_ok": true,
+      "definitive": true,
+      "detected": false,
+      "error_class": null,
+      "error_message": null,
+      "expected_corrupted": false,
+      "fault_mode": "clean",
+      "hidden_size": 16,
+      "id": "clean-08",
+      "mismatch_count": 0,
+      "mismatch_names": [],
+      "non_persistent_buffers": 12,
+      "num_hidden_layers": 2,
+      "outcome": "clean",
+      "variant": "dual"
+    },
+    {
+      "buffer_kinds": [
+        "inv_freq"
+      ],
+      "clean_ok": true,
+      "definitive": true,
+      "detected": false,
+      "error_class": null,
+      "error_message": null,
+      "expected_corrupted": false,
+      "fault_mode": "clean",
+      "hidden_size": 16,
+      "id": "clean-09",
+      "mismatch_count": 0,
+      "mismatch_names": [],
+      "non_persistent_buffers": 9,
+      "num_hidden_layers": 2,
+      "outcome": "clean",
+      "variant": "flat"
+    },
+    {
+      "buffer_kinds": [
+        "position_ids"
+      ],
+      "clean_ok": true,
+      "definitive": true,
+      "detected": false,
+      "error_class": null,
+      "error_message": null,
+      "expected_corrupted": false,
+      "fault_mode": "clean",
+      "hidden_size": 16,
+      "id": "clean-10",
+      "mismatch_count": 0,
+      "mismatch_names": [],
+      "non_persistent_buffers": 2,
+      "num_hidden_layers": 2,
+      "outcome": "clean",
+      "variant": "nested"
+    },
+    {
+      "buffer_kinds": [
+        "inv_freq",
+        "position_ids",
+        "decay"
+      ],
+      "clean_ok": true,
+      "definitive": true,
+      "detected": false,
+      "error_class": null,
+      "error_message": null,
+      "expected_corrupted": false,
+      "fault_mode": "clean",
+      "hidden_size": 16,
+      "id": "clean-11",
+      "mismatch_count": 0,
+      "mismatch_names": [],
+      "non_persistent_buffers": 5,
+      "num_hidden_layers": 2,
+      "outcome": "clean",
+      "variant": "single"
+    },
+    {
+      "buffer_kinds": [
+        "inv_freq",
+        "mask",
+        "ints",
+        "constant"
+      ],
+      "clean_ok": true,
+      "definitive": true,
+      "detected": false,
+      "error_class": null,
+      "error_message": null,
+      "expected_corrupted": false,
+      "fault_mode": "clean",
+      "hidden_size": 16,
+      "id": "clean-12",
+      "mismatch_count": 0,
+      "mismatch_names": [],
+      "non_persistent_buffers": 12,
+      "num_hidden_layers": 2,
+      "outcome": "clean",
+      "variant": "dual"
+    },
+    {
+      "buffer_kinds": [
+        "inv_freq"
+      ],
+      "clean_ok": null,
+      "definitive": true,
+      "detected": true,
+      "error_class": null,
+      "error_message": null,
+      "expected_corrupted": true,
+      "fault_mode": "missing",
+      "hidden_size": 8,
+      "id": "mut-001",
+      "mismatch_count": 6,
+      "mismatch_names": [
+        "layers.0.unit.cos_cached",
+        "layers.0.unit.inv_freq",
+        "layers.0.unit.sin_cached",
+        "rotary.cos_cached",
+        "rotary.inv_freq",
+        "rotary.sin_cached"
+      ],
+      "non_persistent_buffers": 6,
+      "num_hidden_layers": 1,
+      "outcome": "corrupted_buffers",
+      "variant": "flat"
+    },
+    {
+      "buffer_kinds": [
+        "inv_freq"
+      ],
+      "clean_ok": null,
+      "definitive": true,
+      "detected": true,
+      "error_class": null,
+      "error_message": null,
+      "expected_corrupted": true,
+      "fault_mode": "half",
+      "hidden_size": 16,
+      "id": "mut-002",
+      "mismatch_count": 9,
+      "mismatch_names": [
+        "layers.0.unit.cos_cached",
+        "layers.0.unit.inv_freq",
+        "layers.0.unit.sin_cached",
+        "layers.1.unit.cos_cached",
+        "layers.1.unit.inv_freq",
+        "layers.1.unit.sin_cached",
+        "rotary.cos_cached",
+        "rotary.inv_freq"
+      ],
+      "non_persistent_buffers": 9,
+      "num_hidden_layers": 2,
+      "outcome": "corrupted_buffers",
+      "variant": "flat"
+    },
+    {
+      "buffer_kinds": [
+        "inv_freq"
+      ],
+      "clean_ok": null,
+      "definitive": true,
+      "detected": true,
+      "error_class": null,
+      "error_message": null,
+      "expected_corrupted": true,
+      "fault_mode": "skip_last",
+      "hidden_size": 24,
+      "id": "mut-003",
+      "mismatch_count": 4,
+      "mismatch_names": [
+        "layers.0.unit.sin_cached",
+        "layers.1.unit.sin_cached",
+        "layers.2.unit.sin_cached",
+        "rotary.sin_cached"
+      ],
+      "non_persistent_buffers": 12,
+      "num_hidden_layers": 3,
+      "outcome": "corrupted_buffers",
+      "variant": "flat"
+    },
+    {
+      "buffer_kinds": [
+        "inv_freq"
+      ],
+      "clean_ok": null,
+      "definitive": true,
+      "detected": true,
+      "error_class": null,
+      "error_message": null,
+      "expected_corrupted": true,
+      "fault_mode": "skip_first",
+      "hidden_size": 32,
+      "id": "mut-004",
+      "mismatch_count": 2,
+      "mismatch_names": [
+        "layers.0.unit.cos_cached",
+        "rotary.cos_cached"
+      ],
+      "non_persistent_buffers": 6,
+      "num_hidden_layers": 1,
+      "outcome": "corrupted_buffers",
+      "variant": "flat"
+    },
+    {
+      "buffer_kinds": [
+        "inv_freq",
+        "position_ids",
+        "decay"
+      ],
+      "clean_ok": null,
+      "definitive": true,
+      "detected": true,
+      "error_class": null,
+      "error_message": null,
+      "expected_corrupted": true,
+      "fault_mode": "skip_int",
+      "hidden_size": 8,
+      "id": "mut-005",
+      "mismatch_count": 3,
+      "mismatch_names": [
+        "layers.0.unit.position_ids",
+        "layers.1.unit.position_ids",
+        "rotary.position_ids"
+      ],
+      "non_persistent_buffers": 15,
+      "num_hidden_layers": 2,
+      "outcome": "corrupted_buffers",
+      "variant": "flat"
+    },
+    {
+      "buffer_kinds": [
+        "inv_freq",
+        "position_ids",
+        "decay"
+      ],
+      "clean_ok": null,
+      "definitive": true,
+      "detected": true,
+      "error_class": null,
+      "error_message": null,
+      "expected_corrupted": true,
+      "fault_mode": "skip_float",
+      "hidden_size": 16,
+      "id": "mut-006",
+      "mismatch_count": 16,
+      "mismatch_names": [
+        "layers.0.unit.cos_cached",
+        "layers.0.unit.decay_slope",
+        "layers.0.unit.inv_freq",
+        "layers.0.unit.sin_cached",
+        "layers.1.unit.cos_cached",
+        "layers.1.unit.decay_slope",
+        "layers.1.unit.inv_freq",
+        "layers.1.unit.sin_cached"
+      ],
+      "non_persistent_buffers": 20,
+      "num_hidden_layers": 3,
+      "outcome": "corrupted_buffers",
+      "variant": "flat"
+    },
+    {
+      "buffer_kinds": [
+        "inv_freq"
+      ],
+      "clean_ok": null,
+      "definitive": true,
+      "detected": true,
+      "error_class": null,
+      "error_message": null,
+      "expected_corrupted": true,
+      "fault_mode": "only_layer0",
+      "hidden_size": 24,
+      "id": "mut-007",
+      "mismatch_count": 6,
+      "mismatch_names": [
+        "layers.1.unit.cos_cached",
+        "layers.1.unit.inv_freq",
+        "layers.1.unit.sin_cached",
+        "layers.2.unit.cos_cached",
+        "layers.2.unit.inv_freq",
+        "layers.2.unit.sin_cached"
+      ],
+      "non_persistent_buffers": 12,
+      "num_hidden_layers": 3,
+      "outcome": "corrupted_buffers",
+      "variant": "flat"
+    },
+    {
+      "buffer_kinds": [
+        "inv_freq"
+      ],
+      "clean_ok": null,
+      "definitive": true,
+      "detected": true,
+      "error_class": null,
+      "error_message": null,
+      "expected_corrupted": true,
+      "fault_mode": "only_even",
+      "hidden_size": 32,
+      "id": "mut-008",
+      "mismatch_count": 3,
+      "mismatch_names": [
+        "layers.1.unit.cos_cached",
+        "layers.1.unit.inv_freq",
+        "layers.1.unit.sin_cached"
+      ],
+      "non_persistent_buffers": 12,
+      "num_hidden_layers": 3,
+      "outcome": "corrupted_buffers",
+      "variant": "flat"
+    },
+    {
+      "buffer_kinds": [
+        "inv_freq"
+      ],
+      "clean_ok": null,
+      "definitive": true,
+      "detected": true,
+      "error_class": null,
+      "error_message": null,
+      "expected_corrupted": true,
+      "fault_mode": "missing",
+      "hidden_size": 8,
+      "id": "mut-009",
+      "mismatch_count": 9,
+      "mismatch_names": [
+        "blocks.0.attention.rotary.cos_cached",
+        "blocks.0.attention.rotary.inv_freq",
+        "blocks.0.attention.rotary.sin_cached",
+        "blocks.1.attention.rotary.cos_cached",
+        "blocks.1.attention.rotary.inv_freq",
+        "blocks.1.attention.rotary.sin_cached",
+        "blocks.2.attention.rotary.cos_cached",
+        "blocks.2.attention.rotary.inv_freq"
+      ],
+      "non_persistent_buffers": 9,
+      "num_hidden_layers": 3,
+      "outcome": "corrupted_buffers",
+      "variant": "nested"
+    },
+    {
+      "buffer_kinds": [
+        "inv_freq"
+      ],
+      "clean_ok": null,
+      "definitive": true,
+      "detected": true,
+      "error_class": null,
+      "error_message": null,
+      "expected_corrupted": true,
+      "fault_mode": "half",
+      "hidden_size": 16,
+      "id": "mut-010",
+      "mismatch_count": 3,
+      "mismatch_names": [
+        "blocks.0.attention.rotary.cos_cached",
+        "blocks.0.attention.rotary.inv_freq",
+        "blocks.0.attention.rotary.sin_cached"
+      ],
+      "non_persistent_buffers": 3,
+      "num_hidden_layers": 1,
+      "outcome": "corrupted_buffers",
+      "variant": "nested"
+    },
+    {
+      "buffer_kinds": [
+        "inv_freq"
+      ],
+      "clean_ok": null,
+      "definitive": true,
+      "detected": true,
+      "error_class": null,
+      "error_message": null,
+      "expected_corrupted": true,
+      "fault_mode": "skip_last",
+      "hidden_size": 24,
+      "id": "mut-011",
+      "mismatch_count": 2,
+      "mismatch_names": [
+        "blocks.0.attention.rotary.sin_cached",
+        "blocks.1.attention.rotary.sin_cached"
+      ],
+      "non_persistent_buffers": 6,
+      "num_hidden_layers": 2,
+      "outcome": "corrupted_buffers",
+      "variant": "nested"
+    },
+    {
+      "buffer_kinds": [
+        "inv_freq"
+      ],
+      "clean_ok": null,
+      "definitive": true,
+      "detected": true,
+      "error_class": null,
+      "error_message": null,
+      "expected_corrupted": true,
+      "fault_mode": "skip_first",
+      "hidden_size": 32,
+      "id": "mut-012",
+      "mismatch_count": 3,
+      "mismatch_names": [
+        "blocks.0.attention.rotary.cos_cached",
+        "blocks.1.attention.rotary.cos_cached",
+        "blocks.2.attention.rotary.cos_cached"
+      ],
+      "non_persistent_buffers": 9,
+      "num_hidden_layers": 3,
+      "outcome": "corrupted_buffers",
+      "variant": "nested"
+    },
+    {
+      "buffer_kinds": [
+        "inv_freq",
+        "position_ids",
+        "decay"
+      ],
+      "clean_ok": null,
+      "definitive": true,
+      "detected": true,
+      "error_class": null,
+      "error_message": null,
+      "expected_corrupted": true,
+      "fault_mode": "skip_int",
+      "hidden_size": 8,
+      "id": "mut-013",
+      "mismatch_count": 1,
+      "mismatch_names": [
+        "blocks.0.attention.rotary.position_ids"
+      ],
+      "non_persistent_buffers": 5,
+      "num_hidden_layers": 1,
+      "outcome": "corrupted_buffers",
+      "variant": "nested"
+    },
+    {
+      "buffer_kinds": [
+        "inv_freq",
+        "position_ids",
+        "decay"
+      ],
+      "clean_ok": null,
+      "definitive": true,
+      "detected": true,
+      "error_class": null,
+      "error_message": null,
+      "expected_corrupted": true,
+      "fault_mode": "skip_float",
+      "hidden_size": 16,
+      "id": "mut-014",
+      "mismatch_count": 8,
+      "mismatch_names": [
+        "blocks.0.attention.rotary.cos_cached",
+        "blocks.0.attention.rotary.decay_slope",
+        "blocks.0.attention.rotary.inv_freq",
+        "blocks.0.attention.rotary.sin_cached",
+        "blocks.1.attention.rotary.cos_cached",
+        "blocks.1.attention.rotary.decay_slope",
+        "blocks.1.attention.rotary.inv_freq",
+        "blocks.1.attention.rotary.sin_cached"
+      ],
+      "non_persistent_buffers": 10,
+      "num_hidden_layers": 2,
+      "outcome": "corrupted_buffers",
+      "variant": "nested"
+    },
+    {
+      "buffer_kinds": [
+        "inv_freq"
+      ],
+      "clean_ok": null,
+      "definitive": true,
+      "detected": true,
+      "error_class": null,
+      "error_message": null,
+      "expected_corrupted": true,
+      "fault_mode": "only_layer0",
+      "hidden_size": 24,
+      "id": "mut-015",
+      "mismatch_count": 6,
+      "mismatch_names": [
+        "blocks.1.attention.rotary.cos_cached",
+        "blocks.1.attention.rotary.inv_freq",
+        "blocks.1.attention.rotary.sin_cached",
+        "blocks.2.attention.rotary.cos_cached",
+        "blocks.2.attention.rotary.inv_freq",
+        "blocks.2.attention.rotary.sin_cached"
+      ],
+      "non_persistent_buffers": 9,
+      "num_hidden_layers": 3,
+      "outcome": "corrupted_buffers",
+      "variant": "nested"
+    },
+    {
+      "buffer_kinds": [
+        "inv_freq"
+      ],
+      "clean_ok": null,
+      "definitive": true,
+      "detected": true,
+      "error_class": null,
+      "error_message": null,
+      "expected_corrupted": true,
+      "fault_mode": "only_even",
+      "hidden_size": 32,
+      "id": "mut-016",
+      "mismatch_count": 3,
+      "mismatch_names": [
+        "blocks.1.attention.rotary.cos_cached",
+        "blocks.1.attention.rotary.inv_freq",
+        "blocks.1.attention.rotary.sin_cached"
+      ],
+      "non_persistent_buffers": 9,
+      "num_hidden_layers": 3,
+      "outcome": "corrupted_buffers",
+      "variant": "nested"
+    },
+    {
+      "buffer_kinds": [
+        "inv_freq"
+      ],
+      "clean_ok": null,
+      "definitive": true,
+      "detected": true,
+      "error_class": null,
+      "error_message": null,
+      "expected_corrupted": true,
+      "fault_mode": "missing",
+      "hidden_size": 8,
+      "id": "mut-017",
+      "mismatch_count": 3,
+      "mismatch_names": [
+        "pos.cos_cached",
+        "pos.inv_freq",
+        "pos.sin_cached"
+      ],
+      "non_persistent_buffers": 3,
+      "num_hidden_layers": 1,
+      "outcome": "corrupted_buffers",
+      "variant": "single"
+    },
+    {
+      "buffer_kinds": [
+        "inv_freq"
+      ],
+      "clean_ok": null,
+      "definitive": true,
+      "detected": true,
+      "error_class": null,
+      "error_message": null,
+      "expected_corrupted": true,
+      "fault_mode": "half",
+      "hidden_size": 16,
+      "id": "mut-018",
+      "mismatch_count": 3,
+      "mismatch_names": [
+        "pos.cos_cached",
+        "pos.inv_freq",
+        "pos.sin_cached"
+      ],
+      "non_persistent_buffers": 3,
+      "num_hidden_layers": 1,
+      "outcome": "corrupted_buffers",
+      "variant": "single"
+    },
+    {
+      "buffer_kinds": [
+        "inv_freq"
+      ],
+      "clean_ok": null,
+      "definitive": true,
+      "detected": true,
+      "error_class": null,
+      "error_message": null,
+      "expected_corrupted": true,
+      "fault_mode": "skip_last",
+      "hidden_size": 24,
+      "id": "mut-019",
+      "mismatch_count": 1,
+      "mismatch_names": [
+        "pos.sin_cached"
+      ],
+      "non_persistent_buffers": 3,
+      "num_hidden_layers": 1,
+      "outcome": "corrupted_buffers",
+      "variant": "single"
+    },
+    {
+      "buffer_kinds": [
+        "inv_freq"
+      ],
+      "clean_ok": null,
+      "definitive": true,
+      "detected": true,
+      "error_class": null,
+      "error_message": null,
+      "expected_corrupted": true,
+      "fault_mode": "skip_first",
+      "hidden_size": 32,
+      "id": "mut-020",
+      "mismatch_count": 1,
+      "mismatch_names": [
+        "pos.cos_cached"
+      ],
+      "non_persistent_buffers": 3,
+      "num_hidden_layers": 1,
+      "outcome": "corrupted_buffers",
+      "variant": "single"
+    },
+    {
+      "buffer_kinds": [
+        "inv_freq",
+        "position_ids",
+        "decay"
+      ],
+      "clean_ok": null,
+      "definitive": true,
+      "detected": true,
+      "error_class": null,
+      "error_message": null,
+      "expected_corrupted": true,
+      "fault_mode": "skip_int",
+      "hidden_size": 8,
+      "id": "mut-021",
+      "mismatch_count": 1,
+      "mismatch_names": [
+        "pos.position_ids"
+      ],
+      "non_persistent_buffers": 5,
+      "num_hidden_layers": 1,
+      "outcome": "corrupted_buffers",
+      "variant": "single"
+    },
+    {
+      "buffer_kinds": [
+        "inv_freq",
+        "position_ids",
+        "decay"
+      ],
+      "clean_ok": null,
+      "definitive": true,
+      "detected": true,
+      "error_class": null,
+      "error_message": null,
+      "expected_corrupted": true,
+      "fault_mode": "skip_float",
+      "hidden_size": 16,
+      "id": "mut-022",
+      "mismatch_count": 4,
+      "mismatch_names": [
+        "pos.cos_cached",
+        "pos.decay_slope",
+        "pos.inv_freq",
+        "pos.sin_cached"
+      ],
+      "non_persistent_buffers": 5,
+      "num_hidden_layers": 1,
+      "outcome": "corrupted_buffers",
+      "variant": "single"
+    },
+    {
+      "buffer_kinds": [
+        "inv_freq"
+      ],
+      "clean_ok": null,
+      "definitive": true,
+      "detected": true,
+      "error_class": null,
+      "error_message": null,
+      "expected_corrupted": true,
+      "fault_mode": "only_layer0",
+      "hidden_size": 24,
+      "id": "mut-023",
+      "mismatch_count": 6,
+      "mismatch_names": [
+        "layers.1.unit.cos_cached",
+        "layers.1.unit.inv_freq",
+        "layers.1.unit.sin_cached",
+        "layers.2.unit.cos_cached",
+        "layers.2.unit.inv_freq",
+        "layers.2.unit.sin_cached"
+      ],
+      "non_persistent_buffers": 12,
+      "num_hidden_layers": 3,
+      "outcome": "corrupted_buffers",
+      "variant": "flat"
+    },
+    {
+      "buffer_kinds": [
+        "inv_freq"
+      ],
+      "clean_ok": null,
+      "definitive": true,
+      "detected": true,
+      "error_class": null,
+      "error_message": null,
+      "expected_corrupted": true,
+      "fault_mode": "only_even",
+      "hidden_size": 32,
+      "id": "mut-024",
+      "mismatch_count": 3,
+      "mismatch_names": [
+        "layers.1.unit.cos_cached",
+        "layers.1.unit.inv_freq",
+        "layers.1.unit.sin_cached"
+      ],
+      "non_persistent_buffers": 12,
+      "num_hidden_layers": 3,
+      "outcome": "corrupted_buffers",
+      "variant": "flat"
+    },
+    {
+      "buffer_kinds": [
+        "inv_freq"
+      ],
+      "clean_ok": null,
+      "definitive": true,
+      "detected": true,
+      "error_class": null,
+      "error_message": null,
+      "expected_corrupted": true,
+      "fault_mode": "missing",
+      "hidden_size": 8,
+      "id": "mut-025",
+      "mismatch_count": 6,
+      "mismatch_names": [
+        "left.cos_cached",
+        "left.inv_freq",
+        "left.sin_cached",
+        "right.cos_cached",
+        "right.inv_freq",
+        "right.sin_cached"
+      ],
+      "non_persistent_buffers": 6,
+      "num_hidden_layers": 1,
+      "outcome": "corrupted_buffers",
+      "variant": "dual"
+    },
+    {
+      "buffer_kinds": [
+        "inv_freq"
+      ],
+      "clean_ok": null,
+      "definitive": true,
+      "detected": true,
+      "error_class": null,
+      "error_message": null,
+      "expected_corrupted": true,
+      "fault_mode": "half",
+      "hidden_size": 16,
+      "id": "mut-026",
+      "mismatch_count": 6,
+      "mismatch_names": [
+        "left.cos_cached",
+        "left.inv_freq",
+        "left.sin_cached",
+        "right.cos_cached",
+        "right.inv_freq",
+        "right.sin_cached"
+      ],
+      "non_persistent_buffers": 6,
+      "num_hidden_layers": 2,
+      "outcome": "corrupted_buffers",
+      "variant": "dual"
+    },
+    {
+      "buffer_kinds": [
+        "inv_freq"
+      ],
+      "clean_ok": null,
+      "definitive": true,
+      "detected": true,
+      "error_class": null,
+      "error_message": null,
+      "expected_corrupted": true,
+      "fault_mode": "skip_last",
+      "hidden_size": 24,
+      "id": "mut-027",
+      "mismatch_count": 2,
+      "mismatch_names": [
+        "left.sin_cached",
+        "right.sin_cached"
+      ],
+      "non_persistent_buffers": 6,
+      "num_hidden_layers": 3,
+      "outcome": "corrupted_buffers",
+      "variant": "dual"
+    },
+    {
+      "buffer_kinds": [
+        "inv_freq"
+      ],
+      "clean_ok": null,
+      "definitive": true,
+      "detected": true,
+      "error_class": null,
+      "error_message": null,
+      "expected_corrupted": true,
+      "fault_mode": "skip_first",
+      "hidden_size": 32,
+      "id": "mut-028",
+      "mismatch_count": 2,
+      "mismatch_names": [
+        "left.cos_cached",
+        "right.cos_cached"
+      ],
+      "non_persistent_buffers": 6,
+      "num_hidden_layers": 1,
+      "outcome": "corrupted_buffers",
+      "variant": "dual"
+    },
+    {
+      "buffer_kinds": [
+        "inv_freq",
+        "position_ids",
+        "decay"
+      ],
+      "clean_ok": null,
+      "definitive": true,
+      "detected": true,
+      "error_class": null,
+      "error_message": null,
+      "expected_corrupted": true,
+      "fault_mode": "skip_int",
+      "hidden_size": 8,
+      "id": "mut-029",
+      "mismatch_count": 2,
+      "mismatch_names": [
+        "left.position_ids",
+        "right.position_ids"
+      ],
+      "non_persistent_buffers": 10,
+      "num_hidden_layers": 2,
+      "outcome": "corrupted_buffers",
+      "variant": "dual"
+    },
+    {
+      "buffer_kinds": [
+        "inv_freq",
+        "position_ids",
+        "decay"
+      ],
+      "clean_ok": null,
+      "definitive": true,
+      "detected": true,
+      "error_class": null,
+      "error_message": null,
+      "expected_corrupted": true,
+      "fault_mode": "skip_float",
+      "hidden_size": 16,
+      "id": "mut-030",
+      "mismatch_count": 8,
+      "mismatch_names": [
+        "left.cos_cached",
+        "left.decay_slope",
+        "left.inv_freq",
+        "left.sin_cached",
+        "right.cos_cached",
+        "right.decay_slope",
+        "right.inv_freq",
+        "right.sin_cached"
+      ],
+      "non_persistent_buffers": 10,
+      "num_hidden_layers": 3,
+      "outcome": "corrupted_buffers",
+      "variant": "dual"
+    },
+    {
+      "buffer_kinds": [
+        "inv_freq"
+      ],
+      "clean_ok": null,
+      "definitive": true,
+      "detected": true,
+      "error_class": null,
+      "error_message": null,
+      "expected_corrupted": true,
+      "fault_mode": "only_layer0",
+      "hidden_size": 24,
+      "id": "mut-031",
+      "mismatch_count": 3,
+      "mismatch_names": [
+        "right.cos_cached",
+        "right.inv_freq",
+        "right.sin_cached"
+      ],
+      "non_persistent_buffers": 6,
+      "num_hidden_layers": 3,
+      "outcome": "corrupted_buffers",
+      "variant": "dual"
+    },
+    {
+      "buffer_kinds": [
+        "inv_freq"
+      ],
+      "clean_ok": null,
+      "definitive": true,
+      "detected": true,
+      "error_class": null,
+      "error_message": null,
+      "expected_corrupted": true,
+      "fault_mode": "only_even",
+      "hidden_size": 32,
+      "id": "mut-032",
+      "mismatch_count": 3,
+      "mismatch_names": [
+        "right.cos_cached",
+        "right.inv_freq",
+        "right.sin_cached"
+      ],
+      "non_persistent_buffers": 6,
+      "num_hidden_layers": 3,
+      "outcome": "corrupted_buffers",
+      "variant": "dual"
+    },
+    {
+      "buffer_kinds": [
+        "position_ids"
+      ],
+      "clean_ok": null,
+      "definitive": true,
+      "detected": true,
+      "error_class": null,
+      "error_message": null,
+      "expected_corrupted": true,
+      "fault_mode": "missing",
+      "hidden_size": 8,
+      "id": "mut-033",
+      "mismatch_count": 4,
+      "mismatch_names": [
+        "layers.0.unit.position_ids",
+        "layers.1.unit.position_ids",
+        "layers.2.unit.position_ids",
+        "rotary.position_ids"
+      ],
+      "non_persistent_buffers": 4,
+      "num_hidden_layers": 3,
+      "outcome": "corrupted_buffers",
+      "variant": "flat"
+    },
+    {
+      "buffer_kinds": [
+        "position_ids"
+      ],
+      "clean_ok": null,
+      "definitive": true,
+      "detected": true,
+      "error_class": null,
+      "error_message": null,
+      "expected_corrupted": true,
+      "fault_mode": "half",
+      "hidden_size": 16,
+      "id": "mut-034",
+      "mismatch_count": 2,
+      "mismatch_names": [
+        "layers.0.unit.position_ids",
+        "rotary.position_ids"
+      ],
+      "non_persistent_buffers": 2,
+      "num_hidden_layers": 1,
+      "outcome": "corrupted_buffers",
+      "variant": "flat"
+    },
+    {
+      "buffer_kinds": [
+        "position_ids"
+      ],
+      "clean_ok": null,
+      "definitive": true,
+      "detected": true,
+      "error_class": null,
+      "error_message": null,
+      "expected_corrupted": true,
+      "fault_mode": "skip_last",
+      "hidden_size": 24,
+      "id": "mut-035",
+      "mismatch_count": 3,
+      "mismatch_names": [
+        "layers.0.unit.position_ids",
+        "layers.1.unit.position_ids",
+        "rotary.position_ids"
+      ],
+      "non_persistent_buffers": 3,
+      "num_hidden_layers": 2,
+      "outcome": "corrupted_buffers",
+      "variant": "flat"
+    },
+    {
+      "buffer_kinds": [
+        "position_ids"
+      ],
+      "clean_ok": null,
+      "definitive": true,
+      "detected": true,
+      "error_class": null,
+      "error_message": null,
+      "expected_corrupted": true,
+      "fault_mode": "skip_first",
+      "hidden_size": 32,
+      "id": "mut-036",
+      "mismatch_count": 4,
+      "mismatch_names": [
+        "layers.0.unit.position_ids",
+        "layers.1.unit.position_ids",
+        "layers.2.unit.position_ids",
+        "rotary.position_ids"
+      ],
+      "non_persistent_buffers": 4,
+      "num_hidden_layers": 3,
+      "outcome": "corrupted_buffers",
+      "variant": "flat"
+    },
+    {
+      "buffer_kinds": [
+        "inv_freq",
+        "position_ids",
+        "decay"
+      ],
+      "clean_ok": null,
+      "definitive": true,
+      "detected": true,
+      "error_class": null,
+      "error_message": null,
+      "expected_corrupted": true,
+      "fault_mode": "skip_int",
+      "hidden_size": 8,
+      "id": "mut-037",
+      "mismatch_count": 2,
+      "mismatch_names": [
+        "layers.0.unit.position_ids",
+        "rotary.position_ids"
+      ],
+      "non_persistent_buffers": 10,
+      "num_hidden_layers": 1,
+      "outcome": "corrupted_buffers",
+      "variant": "flat"
+    },
+    {
+      "buffer_kinds": [
+        "inv_freq",
+        "position_ids",
+        "decay"
+      ],
+      "clean_ok": null,
+      "definitive": true,
+      "detected": true,
+      "error_class": null,
+      "error_message": null,
+      "expected_corrupted": true,
+      "fault_mode": "skip_float",
+      "hidden_size": 16,
+      "id": "mut-038",
+      "mismatch_count": 12,
+      "mismatch_names": [
+        "layers.0.unit.cos_cached",
+        "layers.0.unit.decay_slope",
+        "layers.0.unit.inv_freq",
+        "layers.0.unit.sin_cached",
+        "layers.1.unit.cos_cached",
+        "layers.1.unit.decay_slope",
+        "layers.1.unit.inv_freq",
+        "layers.1.unit.sin_cached"
+      ],
+      "non_persistent_buffers": 15,
+      "num_hidden_layers": 2,
+      "outcome": "corrupted_buffers",
+      "variant": "flat"
+    },
+    {
+      "buffer_kinds": [
+        "position_ids"
+      ],
+      "clean_ok": null,
+      "definitive": true,
+      "detected": true,
+      "error_class": null,
+      "error_message": null,
+      "expected_corrupted": true,
+      "fault_mode": "only_layer0",
+      "hidden_size": 24,
+      "id": "mut-039",
+      "mismatch_count": 2,
+      "mismatch_names": [
+        "layers.1.unit.position_ids",
+        "layers.2.unit.position_ids"
+      ],
+      "non_persistent_buffers": 4,
+      "num_hidden_layers": 3,
+      "outcome": "corrupted_buffers",
+      "variant": "flat"
+    },
+    {
+      "buffer_kinds": [
+        "position_ids"
+      ],
+      "clean_ok": null,
+      "definitive": true,
+      "detected": true,
+      "error_class": null,
+      "error_message": null,
+      "expected_corrupted": true,
+      "fault_mode": "only_even",
+      "hidden_size": 32,
+      "id": "mut-040",
+      "mismatch_count": 1,
+      "mismatch_names": [
+        "layers.1.unit.position_ids"
+      ],
+      "non_persistent_buffers": 4,
+      "num_hidden_layers": 3,
+      "outcome": "corrupted_buffers",
+      "variant": "flat"
+    },
+    {
+      "buffer_kinds": [
+        "position_ids"
+      ],
+      "clean_ok": null,
+      "definitive": true,
+      "detected": true,
+      "error_class": null,
+      "error_message": null,
+      "expected_corrupted": true,
+      "fault_mode": "missing",
+      "hidden_size": 8,
+      "id": "mut-041",
+      "mismatch_count": 2,
+      "mismatch_names": [
+        "blocks.0.attention.rotary.position_ids",
+        "blocks.1.attention.rotary.position_ids"
+      ],
+      "non_persistent_buffers": 2,
+      "num_hidden_layers": 2,
+      "outcome": "corrupted_buffers",
+      "variant": "nested"
+    },
+    {
+      "buffer_kinds": [
+        "position_ids"
+      ],
+      "clean_ok": null,
+      "definitive": true,
+      "detected": true,
+      "error_class": null,
+      "error_message": null,
+      "expected_corrupted": true,
+      "fault_mode": "half",
+      "hidden_size": 16,
+      "id": "mut-042",
+      "mismatch_count": 3,
+      "mismatch_names": [
+        "blocks.0.attention.rotary.position_ids",
+        "blocks.1.attention.rotary.position_ids",
+        "blocks.2.attention.rotary.position_ids"
+      ],
+      "non_persistent_buffers": 3,
+      "num_hidden_layers": 3,
+      "outcome": "corrupted_buffers",
+      "variant": "nested"
+    },
+    {
+      "buffer_kinds": [
+        "position_ids"
+      ],
+      "clean_ok": null,
+      "definitive": true,
+      "detected": true,
+      "error_class": null,
+      "error_message": null,
+      "expected_corrupted": true,
+      "fault_mode": "skip_last",
+      "hidden_size": 24,
+      "id": "mut-043",
+      "mismatch_count": 1,
+      "mismatch_names": [
+        "blocks.0.attention.rotary.position_ids"
+      ],
+      "non_persistent_buffers": 1,
+      "num_hidden_layers": 1,
+      "outcome": "corrupted_buffers",
+      "variant": "nested"
+    },
+    {
+      "buffer_kinds": [
+        "position_ids"
+      ],
+      "clean_ok": null,
+      "definitive": true,
+      "detected": true,
+      "error_class": null,
+      "error_message": null,
+      "expected_corrupted": true,
+      "fault_mode": "skip_first",
+      "hidden_size": 32,
+      "id": "mut-044",
+      "mismatch_count": 2,
+      "mismatch_names": [
+        "blocks.0.attention.rotary.position_ids",
+        "blocks.1.attention.rotary.position_ids"
+      ],
+      "non_persistent_buffers": 2,
+      "num_hidden_layers": 2,
+      "outcome": "corrupted_buffers",
+      "variant": "nested"
+    },
+    {
+      "buffer_kinds": [
+        "inv_freq",
+        "position_ids",
+        "decay"
+      ],
+      "clean_ok": null,
+      "definitive": true,
+      "detected": true,
+      "error_class": null,
+      "error_message": null,
+      "expected_corrupted": true,
+      "fault_mode": "skip_int",
+      "hidden_size": 8,
+      "id": "mut-045",
+      "mismatch_count": 3,
+      "mismatch_names": [
+        "blocks.0.attention.rotary.position_ids",
+        "blocks.1.attention.rotary.position_ids",
+        "blocks.2.attention.rotary.position_ids"
+      ],
+      "non_persistent_buffers": 15,
+      "num_hidden_layers": 3,
+      "outcome": "corrupted_buffers",
+      "variant": "nested"
+    },
+    {
+      "buffer_kinds": [
+        "inv_freq",
+        "position_ids",
+        "decay"
+      ],
+      "clean_ok": null,
+      "definitive": true,
+      "detected": true,
+      "error_class": null,
+      "error_message": null,
+      "expected_corrupted": true,
+      "fault_mode": "skip_float",
+      "hidden_size": 16,
+      "id": "mut-046",
+      "mismatch_count": 4,
+      "mismatch_names": [
+        "blocks.0.attention.rotary.cos_cached",
+        "blocks.0.attention.rotary.decay_slope",
+        "blocks.0.attention.rotary.inv_freq",
+        "blocks.0.attention.rotary.sin_cached"
+      ],
+      "non_persistent_buffers": 5,
+      "num_hidden_layers": 1,
+      "outcome": "corrupted_buffers",
+      "variant": "nested"
+    },
+    {
+      "buffer_kinds": [
+        "position_ids"
+      ],
+      "clean_ok": null,
+      "definitive": true,
+      "detected": true,
+      "error_class": null,
+      "error_message": null,
+      "expected_corrupted": true,
+      "fault_mode": "only_layer0",
+      "hidden_size": 24,
+      "id": "mut-047",
+      "mismatch_count": 2,
+      "mismatch_names": [
+        "blocks.1.attention.rotary.position_ids",
+        "blocks.2.attention.rotary.position_ids"
+      ],
+      "non_persistent_buffers": 3,
+      "num_hidden_layers": 3,
+      "outcome": "corrupted_buffers",
+      "variant": "nested"
+    },
+    {
+      "buffer_kinds": [
+        "position_ids"
+      ],
+      "clean_ok": null,
+      "definitive": true,
+      "detected": true,
+      "error_class": null,
+      "error_message": null,
+      "expected_corrupted": true,
+      "fault_mode": "only_even",
+      "hidden_size": 32,
+      "id": "mut-048",
+      "mismatch_count": 1,
+      "mismatch_names": [
+        "blocks.1.attention.rotary.position_ids"
+      ],
+      "non_persistent_buffers": 3,
+      "num_hidden_layers": 3,
+      "outcome": "corrupted_buffers",
+      "variant": "nested"
+    },
+    {
+      "buffer_kinds": [
+        "position_ids"
+      ],
+      "clean_ok": null,
+      "definitive": true,
+      "detected": true,
+      "error_class": null,
+      "error_message": null,
+      "expected_corrupted": true,
+      "fault_mode": "missing",
+      "hidden_size": 8,
+      "id": "mut-049",
+      "mismatch_count": 1,
+      "mismatch_names": [
+        "pos.position_ids"
+      ],
+      "non_persistent_buffers": 1,
+      "num_hidden_layers": 1,
+      "outcome": "corrupted_buffers",
+      "variant": "single"
+    },
+    {
+      "buffer_kinds": [
+        "position_ids"
+      ],
+      "clean_ok": null,
+      "definitive": true,
+      "detected": true,
+      "error_class": null,
+      "error_message": null,
+      "expected_corrupted": true,
+      "fault_mode": "half",
+      "hidden_size": 16,
+      "id": "mut-050",
+      "mismatch_count": 1,
+      "mismatch_names": [
+        "pos.position_ids"
+      ],
+      "non_persistent_buffers": 1,
+      "num_hidden_layers": 1,
+      "outcome": "corrupted_buffers",
+      "variant": "single"
+    },
+    {
+      "buffer_kinds": [
+        "position_ids"
+      ],
+      "clean_ok": null,
+      "definitive": true,
+      "detected": true,
+      "error_class": null,
+      "error_message": null,
+      "expected_corrupted": true,
+      "fault_mode": "skip_last",
+      "hidden_size": 24,
+      "id": "mut-051",
+      "mismatch_count": 1,
+      "mismatch_names": [
+        "pos.position_ids"
+      ],
+      "non_persistent_buffers": 1,
+      "num_hidden_layers": 1,
+      "outcome": "corrupted_buffers",
+      "variant": "single"
+    },
+    {
+      "buffer_kinds": [
+        "position_ids"
+      ],
+      "clean_ok": null,
+      "definitive": true,
+      "detected": true,
+      "error_class": null,
+      "error_message": null,
+      "expected_corrupted": true,
+      "fault_mode": "skip_first",
+      "hidden_size": 32,
+      "id": "mut-052",
+      "mismatch_count": 1,
+      "mismatch_names": [
+        "pos.position_ids"
+      ],
+      "non_persistent_buffers": 1,
+      "num_hidden_layers": 1,
+      "outcome": "corrupted_buffers",
+      "variant": "single"
+    },
+    {
+      "buffer_kinds": [
+        "inv_freq",
+        "position_ids",
+        "decay"
+      ],
+      "clean_ok": null,
+      "definitive": true,
+      "detected": true,
+      "error_class": null,
+      "error_message": null,
+      "expected_corrupted": true,
+      "fault_mode": "skip_int",
+      "hidden_size": 8,
+      "id": "mut-053",
+      "mismatch_count": 1,
+      "mismatch_names": [
+        "pos.position_ids"
+      ],
+      "non_persistent_buffers": 5,
+      "num_hidden_layers": 1,
+      "outcome": "corrupted_buffers",
+      "variant": "single"
+    },
+    {
+      "buffer_kinds": [
+        "inv_freq",
+        "position_ids",
+        "decay"
+      ],
+      "clean_ok": null,
+      "definitive": true,
+      "detected": true,
+      "error_class": null,
+      "error_message": null,
+      "expected_corrupted": true,
+      "fault_mode": "skip_float",
+      "hidden_size": 16,
+      "id": "mut-054",
+      "mismatch_count": 4,
+      "mismatch_names": [
+        "pos.cos_cached",
+        "pos.decay_slope",
+        "pos.inv_freq",
+        "pos.sin_cached"
+      ],
+      "non_persistent_buffers": 5,
+      "num_hidden_layers": 1,
+      "outcome": "corrupted_buffers",
+      "variant": "single"
+    },
+    {
+      "buffer_kinds": [
+        "position_ids"
+      ],
+      "clean_ok": null,
+      "definitive": true,
+      "detected": true,
+      "error_class": null,
+      "error_message": null,
+      "expected_corrupted": true,
+      "fault_mode": "only_layer0",
+      "hidden_size": 24,
+      "id": "mut-055",
+      "mismatch_count": 2,
+      "mismatch_names": [
+        "layers.1.unit.position_ids",
+        "layers.2.unit.position_ids"
+      ],
+      "non_persistent_buffers": 4,
+      "num_hidden_layers": 3,
+      "outcome": "corrupted_buffers",
+      "variant": "flat"
+    },
+    {
+      "buffer_kinds": [
+        "position_ids"
+      ],
+      "clean_ok": null,
+      "definitive": true,
+      "detected": true,
+      "error_class": null,
+      "error_message": null,
+      "expected_corrupted": true,
+      "fault_mode": "only_even",
+      "hidden_size": 32,
+      "id": "mut-056",
+      "mismatch_count": 1,
+      "mismatch_names": [
+        "layers.1.unit.position_ids"
+      ],
+      "non_persistent_buffers": 4,
+      "num_hidden_layers": 3,
+      "outcome": "corrupted_buffers",
+      "variant": "flat"
+    },
+    {
+      "buffer_kinds": [
+        "position_ids"
+      ],
+      "clean_ok": null,
+      "definitive": true,
+      "detected": true,
+      "error_class": null,
+      "error_message": null,
+      "expected_corrupted": true,
+      "fault_mode": "missing",
+      "hidden_size": 8,
+      "id": "mut-057",
+      "mismatch_count": 2,
+      "mismatch_names": [
+        "left.position_ids",
+        "right.position_ids"
+      ],
+      "non_persistent_buffers": 2,
+      "num_hidden_layers": 3,
+      "outcome": "corrupted_buffers",
+      "variant": "dual"
+    },
+    {
+      "buffer_kinds": [
+        "position_ids"
+      ],
+      "clean_ok": null,
+      "definitive": true,
+      "detected": true,
+      "error_class": null,
+      "error_message": null,
+      "expected_corrupted": true,
+      "fault_mode": "half",
+      "hidden_size": 16,
+      "id": "mut-058",
+      "mismatch_count": 2,
+      "mismatch_names": [
+        "left.position_ids",
+        "right.position_ids"
+      ],
+      "non_persistent_buffers": 2,
+      "num_hidden_layers": 1,
+      "outcome": "corrupted_buffers",
+      "variant": "dual"
+    },
+    {
+      "buffer_kinds": [
+        "position_ids"
+      ],
+      "clean_ok": null,
+      "definitive": true,
+      "detected": true,
+      "error_class": null,
+      "error_message": null,
+      "expected_corrupted": true,
+      "fault_mode": "skip_last",
+      "hidden_size": 24,
+      "id": "mut-059",
+      "mismatch_count": 2,
+      "mismatch_names": [
+        "left.position_ids",
+        "right.position_ids"
+      ],
+      "non_persistent_buffers": 2,
+      "num_hidden_layers": 2,
+      "outcome": "corrupted_buffers",
+      "variant": "dual"
+    },
+    {
+      "buffer_kinds": [
+        "position_ids"
+      ],
+      "clean_ok": null,
+      "definitive": true,
+      "detected": true,
+      "error_class": null,
+      "error_message": null,
+      "expected_corrupted": true,
+      "fault_mode": "skip_first",
+      "hidden_size": 32,
+      "id": "mut-060",
+      "mismatch_count": 2,
+      "mismatch_names": [
+        "left.position_ids",
+        "right.position_ids"
+      ],
+      "non_persistent_buffers": 2,
+      "num_hidden_layers": 3,
+      "outcome": "corrupted_buffers",
+      "variant": "dual"
+    },
+    {
+      "buffer_kinds": [
+        "inv_freq",
+        "position_ids",
+        "decay"
+      ],
+      "clean_ok": null,
+      "definitive": true,
+      "detected": true,
+      "error_class": null,
+      "error_message": null,
+      "expected_corrupted": true,
+      "fault_mode": "skip_int",
+      "hidden_size": 8,
+      "id": "mut-061",
+      "mismatch_count": 2,
+      "mismatch_names": [
+        "left.position_ids",
+        "right.position_ids"
+      ],
+      "non_persistent_buffers": 10,
+      "num_hidden_layers": 1,
+      "outcome": "corrupted_buffers",
+      "variant": "dual"
+    },
+    {
+      "buffer_kinds": [
+        "inv_freq",
+        "position_ids",
+        "decay"
+      ],
+      "clean_ok": null,
+      "definitive": true,
+      "detected": true,
+      "error_class": null,
+      "error_message": null,
+      "expected_corrupted": true,
+      "fault_mode": "skip_float",
+      "hidden_size": 16,
+      "id": "mut-062",
+      "mismatch_count": 8,
+      "mismatch_names": [
+        "left.cos_cached",
+        "left.decay_slope",
+        "left.inv_freq",
+        "left.sin_cached",
+        "right.cos_cached",
+        "right.decay_slope",
+        "right.inv_freq",
+        "right.sin_cached"
+      ],
+      "non_persistent_buffers": 10,
+      "num_hidden_layers": 2,
+      "outcome": "corrupted_buffers",
+      "variant": "dual"
+    },
+    {
+      "buffer_kinds": [
+        "position_ids"
+      ],
+      "clean_ok": null,
+      "definitive": true,
+      "detected": true,
+      "error_class": null,
+      "error_message": null,
+      "expected_corrupted": true,
+      "fault_mode": "only_layer0",
+      "hidden_size": 24,
+      "id": "mut-063",
+      "mismatch_count": 1,
+      "mismatch_names": [
+        "right.position_ids"
+      ],
+      "non_persistent_buffers": 2,
+      "num_hidden_layers": 3,
+      "outcome": "corrupted_buffers",
+      "variant": "dual"
+    },
+    {
+      "buffer_kinds": [
+        "position_ids"
+      ],
+      "clean_ok": null,
+      "definitive": true,
+      "detected": true,
+      "error_class": null,
+      "error_message": null,
+      "expected_corrupted": true,
+      "fault_mode": "only_even",
+      "hidden_size": 32,
+      "id": "mut-064",
+      "mismatch_count": 1,
+      "mismatch_names": [
+        "right.position_ids"
+      ],
+      "non_persistent_buffers": 2,
+      "num_hidden_layers": 3,
+      "outcome": "corrupted_buffers",
+      "variant": "dual"
+    },
+    {
+      "buffer_kinds": [
+        "inv_freq",
+        "position_ids",
+        "decay"
+      ],
+      "clean_ok": null,
+      "definitive": true,
+      "detected": true,
+      "error_class": null,
+      "error_message": null,
+      "expected_corrupted": true,
+      "fault_mode": "missing",
+      "hidden_size": 8,
+      "id": "mut-065",
+      "mismatch_count": 15,
+      "mismatch_names": [
+        "layers.0.unit.cos_cached",
+        "layers.0.unit.decay_slope",
+        "layers.0.unit.inv_freq",
+        "layers.0.unit.position_ids",
+        "layers.0.unit.sin_cached",
+        "layers.1.unit.cos_cached",
+        "layers.1.unit.decay_slope",
+        "layers.1.unit.inv_freq"
+      ],
+      "non_persistent_buffers": 15,
+      "num_hidden_layers": 2,
+      "outcome": "corrupted_buffers",
+      "variant": "flat"
+    },
+    {
+      "buffer_kinds": [
+        "inv_freq",
+        "position_ids",
+        "decay"
+      ],
+      "clean_ok": null,
+      "definitive": true,
+      "detected": true,
+      "error_class": null,
+      "error_message": null,
+      "expected_corrupted": true,
+      "fault_mode": "half",
+      "hidden_size": 16,
+      "id": "mut-066",
+      "mismatch_count": 20,
+      "mismatch_names": [
+        "layers.0.unit.cos_cached",
+        "layers.0.unit.decay_slope",
+        "layers.0.unit.inv_freq",
+        "layers.0.unit.position_ids",
+        "layers.0.unit.sin_cached",
+        "layers.1.unit.cos_cached",
+        "layers.1.unit.decay_slope",
+        "layers.1.unit.inv_freq"
+      ],
+      "non_persistent_buffers": 20,
+      "num_hidden_layers": 3,
+      "outcome": "corrupted_buffers",
+      "variant": "flat"
+    },
+    {
+      "buffer_kinds": [
+        "inv_freq",
+        "position_ids",
+        "decay"
+      ],
+      "clean_ok": null,
+      "definitive": true,
+      "detected": true,
+      "error_class": null,
+      "error_message": null,
+      "expected_corrupted": true,
+      "fault_mode": "skip_last",
+      "hidden_size": 24,
+      "id": "mut-067",
+      "mismatch_count": 2,
+      "mismatch_names": [
+        "layers.0.unit.sin_cached",
+        "rotary.sin_cached"
+      ],
+      "non_persistent_buffers": 10,
+      "num_hidden_layers": 1,
+      "outcome": "corrupted_buffers",
+      "variant": "flat"
+    },
+    {
+      "buffer_kinds": [
+        "inv_freq",
+        "position_ids",
+        "decay"
+      ],
+      "clean_ok": null,
+      "definitive": true,
+      "detected": true,
+      "error_class": null,
+      "error_message": null,
+      "expected_corrupted": true,
+      "fault_mode": "skip_first",
+      "hidden_size": 32,
+      "id": "mut-068",
+      "mismatch_count": 3,
+      "mismatch_names": [
+        "layers.0.unit.cos_cached",
+        "layers.1.unit.cos_cached",
+        "rotary.cos_cached"
+      ],
+      "non_persistent_buffers": 15,
+      "num_hidden_layers": 2,
+      "outcome": "corrupted_buffers",
+      "variant": "flat"
+    },
+    {
+      "buffer_kinds": [
+        "inv_freq",
+        "position_ids",
+        "decay"
+      ],
+      "clean_ok": null,
+      "definitive": true,
+      "detected": true,
+      "error_class": null,
+      "error_message": null,
+      "expected_corrupted": true,
+      "fault_mode": "skip_int",
+      "hidden_size": 8,
+      "id": "mut-069",
+      "mismatch_count": 4,
+      "mismatch_names": [
+        "layers.0.unit.position_ids",
+        "layers.1.unit.position_ids",
+        "layers.2.unit.position_ids",
+        "rotary.position_ids"
+      ],
+      "non_persistent_buffers": 20,
+      "num_hidden_layers": 3,
+      "outcome": "corrupted_buffers",
+      "variant": "flat"
+    },
+    {
+      "buffer_kinds": [
+        "inv_freq",
+        "position_ids",
+        "decay"
+      ],
+      "clean_ok": null,
+      "definitive": true,
+      "detected": true,
+      "error_class": null,
+      "error_message": null,
+      "expected_corrupted": true,
+      "fault_mode": "skip_float",
+      "hidden_size": 16,
+      "id": "mut-070",
+      "mismatch_count": 8,
+      "mismatch_names": [
+        "layers.0.unit.cos_cached",
+        "layers.0.unit.decay_slope",
+        "layers.0.unit.inv_freq",
+        "layers.0.unit.sin_cached",
+        "rotary.cos_cached",
+        "rotary.decay_slope",
+        "rotary.inv_freq",
+        "rotary.sin_cached"
+      ],
+      "non_persistent_buffers": 10,
+      "num_hidden_layers": 1,
+      "outcome": "corrupted_buffers",
+      "variant": "flat"
+    },
+    {
+      "buffer_kinds": [
+        "inv_freq",
+        "position_ids",
+        "decay"
+      ],
+      "clean_ok": null,
+      "definitive": true,
+      "detected": true,
+      "error_class": null,
+      "error_message": null,
+      "expected_corrupted": true,
+      "fault_mode": "only_layer0",
+      "hidden_size": 24,
+      "id": "mut-071",
+      "mismatch_count": 10,
+      "mismatch_names": [
+        "layers.1.unit.cos_cached",
+        "layers.1.unit.decay_slope",
+        "layers.1.unit.inv_freq",
+        "layers.1.unit.position_ids",
+        "layers.1.unit.sin_cached",
+        "layers.2.unit.cos_cached",
+        "layers.2.unit.decay_slope",
+        "layers.2.unit.inv_freq"
+      ],
+      "non_persistent_buffers": 20,
+      "num_hidden_layers": 3,
+      "outcome": "corrupted_buffers",
+      "variant": "flat"
+    },
+    {
+      "buffer_kinds": [
+        "inv_freq",
+        "position_ids",
+        "decay"
+      ],
+      "clean_ok": null,
+      "definitive": true,
+      "detected": true,
+      "error_class": null,
+      "error_message": null,
+      "expected_corrupted": true,
+      "fault_mode": "only_even",
+      "hidden_size": 32,
+      "id": "mut-072",
+      "mismatch_count": 5,
+      "mismatch_names": [
+        "layers.1.unit.cos_cached",
+        "layers.1.unit.decay_slope",
+        "layers.1.unit.inv_freq",
+        "layers.1.unit.position_ids",
+        "layers.1.unit.sin_cached"
+      ],
+      "non_persistent_buffers": 20,
+      "num_hidden_layers": 3,
+      "outcome": "corrupted_buffers",
+      "variant": "flat"
+    },
+    {
+      "buffer_kinds": [
+        "inv_freq",
+        "position_ids",
+        "decay"
+      ],
+      "clean_ok": null,
+      "definitive": true,
+      "detected": true,
+      "error_class": null,
+      "error_message": null,
+      "expected_corrupted": true,
+      "fault_mode": "missing",
+      "hidden_size": 8,
+      "id": "mut-073",
+      "mismatch_count": 5,
+      "mismatch_names": [
+        "blocks.0.attention.rotary.cos_cached",
+        "blocks.0.attention.rotary.decay_slope",
+        "blocks.0.attention.rotary.inv_freq",
+        "blocks.0.attention.rotary.position_ids",
+        "blocks.0.attention.rotary.sin_cached"
+      ],
+      "non_persistent_buffers": 5,
+      "num_hidden_layers": 1,
+      "outcome": "corrupted_buffers",
+      "variant": "nested"
+    },
+    {
+      "buffer_kinds": [
+        "inv_freq",
+        "position_ids",
+        "decay"
+      ],
+      "clean_ok": null,
+      "definitive": true,
+      "detected": true,
+      "error_class": null,
+      "error_message": null,
+      "expected_corrupted": true,
+      "fault_mode": "half",
+      "hidden_size": 16,
+      "id": "mut-074",
+      "mismatch_count": 10,
+      "mismatch_names": [
+        "blocks.0.attention.rotary.cos_cached",
+        "blocks.0.attention.rotary.decay_slope",
+        "blocks.0.attention.rotary.inv_freq",
+        "blocks.0.attention.rotary.position_ids",
+        "blocks.0.attention.rotary.sin_cached",
+        "blocks.1.attention.rotary.cos_cached",
+        "blocks.1.attention.rotary.decay_slope",
+        "blocks.1.attention.rotary.inv_freq"
+      ],
+      "non_persistent_buffers": 10,
+      "num_hidden_layers": 2,
+      "outcome": "corrupted_buffers",
+      "variant": "nested"
+    },
+    {
+      "buffer_kinds": [
+        "inv_freq",
+        "position_ids",
+        "decay"
+      ],
+      "clean_ok": null,
+      "definitive": true,
+      "detected": true,
+      "error_class": null,
+      "error_message": null,
+      "expected_corrupted": true,
+      "fault_mode": "skip_last",
+      "hidden_size": 24,
+      "id": "mut-075",
+      "mismatch_count": 3,
+      "mismatch_names": [
+        "blocks.0.attention.rotary.sin_cached",
+        "blocks.1.attention.rotary.sin_cached",
+        "blocks.2.attention.rotary.sin_cached"
+      ],
+      "non_persistent_buffers": 15,
+      "num_hidden_layers": 3,
+      "outcome": "corrupted_buffers",
+      "variant": "nested"
+    },
+    {
+      "buffer_kinds": [
+        "inv_freq",
+        "position_ids",
+        "decay"
+      ],
+      "clean_ok": null,
+      "definitive": true,
+      "detected": true,
+      "error_class": null,
+      "error_message": null,
+      "expected_corrupted": true,
+      "fault_mode": "skip_first",
+      "hidden_size": 32,
+      "id": "mut-076",
+      "mismatch_count": 1,
+      "mismatch_names": [
+        "blocks.0.attention.rotary.cos_cached"
+      ],
+      "non_persistent_buffers": 5,
+      "num_hidden_layers": 1,
+      "outcome": "corrupted_buffers",
+      "variant": "nested"
+    },
+    {
+      "buffer_kinds": [
+        "inv_freq",
+        "position_ids",
+        "decay"
+      ],
+      "clean_ok": null,
+      "definitive": true,
+      "detected": true,
+      "error_class": null,
+      "error_message": null,
+      "expected_corrupted": true,
+      "fault_mode": "skip_int",
+      "hidden_size": 8,
+      "id": "mut-077",
+      "mismatch_count": 2,
+      "mismatch_names": [
+        "blocks.0.attention.rotary.position_ids",
+        "blocks.1.attention.rotary.position_ids"
+      ],
+      "non_persistent_buffers": 10,
+      "num_hidden_layers": 2,
+      "outcome": "corrupted_buffers",
+      "variant": "nested"
+    },
+    {
+      "buffer_kinds": [
+        "inv_freq",
+        "position_ids",
+        "decay"
+      ],
+      "clean_ok": null,
+      "definitive": true,
+      "detected": true,
+      "error_class": null,
+      "error_message": null,
+      "expected_corrupted": true,
+      "fault_mode": "skip_float",
+      "hidden_size": 16,
+      "id": "mut-078",
+      "mismatch_count": 12,
+      "mismatch_names": [
+        "blocks.0.attention.rotary.cos_cached",
+        "blocks.0.attention.rotary.decay_slope",
+        "blocks.0.attention.rotary.inv_freq",
+        "blocks.0.attention.rotary.sin_cached",
+        "blocks.1.attention.rotary.cos_cached",
+        "blocks.1.attention.rotary.decay_slope",
+        "blocks.1.attention.rotary.inv_freq",
+        "blocks.1.attention.rotary.sin_cached"
+      ],
+      "non_persistent_buffers": 15,
+      "num_hidden_layers": 3,
+      "outcome": "corrupted_buffers",
+      "variant": "nested"
+    },
+    {
+      "buffer_kinds": [
+        "inv_freq",
+        "position_ids",
+        "decay"
+      ],
+      "clean_ok": null,
+      "definitive": true,
+      "detected": true,
+      "error_class": null,
+      "error_message": null,
+      "expected_corrupted": true,
+      "fault_mode": "only_layer0",
+      "hidden_size": 24,
+      "id": "mut-079",
+      "mismatch_count": 10,
+      "mismatch_names": [
+        "blocks.1.attention.rotary.cos_cached",
+        "blocks.1.attention.rotary.decay_slope",
+        "blocks.1.attention.rotary.inv_freq",
+        "blocks.1.attention.rotary.position_ids",
+        "blocks.1.attention.rotary.sin_cached",
+        "blocks.2.attention.rotary.cos_cached",
+        "blocks.2.attention.rotary.decay_slope",
+        "blocks.2.attention.rotary.inv_freq"
+      ],
+      "non_persistent_buffers": 15,
+      "num_hidden_layers": 3,
+      "outcome": "corrupted_buffers",
+      "variant": "nested"
+    },
+    {
+      "buffer_kinds": [
+        "inv_freq",
+        "position_ids",
+        "decay"
+      ],
+      "clean_ok": null,
+      "definitive": true,
+      "detected": true,
+      "error_class": null,
+      "error_message": null,
+      "expected_corrupted": true,
+      "fault_mode": "only_even",
+      "hidden_size": 32,
+      "id": "mut-080",
+      "mismatch_count": 5,
+      "mismatch_names": [
+        "blocks.1.attention.rotary.cos_cached",
+        "blocks.1.attention.rotary.decay_slope",
+        "blocks.1.attention.rotary.inv_freq",
+        "blocks.1.attention.rotary.position_ids",
+        "blocks.1.attention.rotary.sin_cached"
+      ],
+      "non_persistent_buffers": 15,
+      "num_hidden_layers": 3,
+      "outcome": "corrupted_buffers",
+      "variant": "nested"
+    },
+    {
+      "buffer_kinds": [
+        "inv_freq",
+        "position_ids",
+        "decay"
+      ],
+      "clean_ok": null,
+      "definitive": true,
+      "detected": true,
+      "error_class": null,
+      "error_message": null,
+      "expected_corrupted": true,
+      "fault_mode": "missing",
+      "hidden_size": 8,
+      "id": "mut-081",
+      "mismatch_count": 5,
+      "mismatch_names": [
+        "pos.cos_cached",
+        "pos.decay_slope",
+        "pos.inv_freq",
+        "pos.position_ids",
+        "pos.sin_cached"
+      ],
+      "non_persistent_buffers": 5,
+      "num_hidden_layers": 1,
+      "outcome": "corrupted_buffers",
+      "variant": "single"
+    },
+    {
+      "buffer_kinds": [
+        "inv_freq",
+        "position_ids",
+        "decay"
+      ],
+      "clean_ok": null,
+      "definitive": true,
+      "detected": true,
+      "error_class": null,
+      "error_message": null,
+      "expected_corrupted": true,
+      "fault_mode": "half",
+      "hidden_size": 16,
+      "id": "mut-082",
+      "mismatch_count": 5,
+      "mismatch_names": [
+        "pos.cos_cached",
+        "pos.decay_slope",
+        "pos.inv_freq",
+        "pos.position_ids",
+        "pos.sin_cached"
+      ],
+      "non_persistent_buffers": 5,
+      "num_hidden_layers": 1,
+      "outcome": "corrupted_buffers",
+      "variant": "single"
+    },
+    {
+      "buffer_kinds": [
+        "inv_freq",
+        "position_ids",
+        "decay"
+      ],
+      "clean_ok": null,
+      "definitive": true,
+      "detected": true,
+      "error_class": null,
+      "error_message": null,
+      "expected_corrupted": true,
+      "fault_mode": "skip_last",
+      "hidden_size": 24,
+      "id": "mut-083",
+      "mismatch_count": 1,
+      "mismatch_names": [
+        "pos.sin_cached"
+      ],
+      "non_persistent_buffers": 5,
+      "num_hidden_layers": 1,
+      "outcome": "corrupted_buffers",
+      "variant": "single"
+    },
+    {
+      "buffer_kinds": [
+        "inv_freq",
+        "position_ids",
+        "decay"
+      ],
+      "clean_ok": null,
+      "definitive": true,
+      "detected": true,
+      "error_class": null,
+      "error_message": null,
+      "expected_corrupted": true,
+      "fault_mode": "skip_first",
+      "hidden_size": 32,
+      "id": "mut-084",
+      "mismatch_count": 1,
+      "mismatch_names": [
+        "pos.cos_cached"
+      ],
+      "non_persistent_buffers": 5,
+      "num_hidden_layers": 1,
+      "outcome": "corrupted_buffers",
+      "variant": "single"
+    },
+    {
+      "buffer_kinds": [
+        "inv_freq",
+        "position_ids",
+        "decay"
+      ],
+      "clean_ok": null,
+      "definitive": true,
+      "detected": true,
+      "error_class": null,
+      "error_message": null,
+      "expected_corrupted": true,
+      "fault_mode": "skip_int",
+      "hidden_size": 8,
+      "id": "mut-085",
+      "mismatch_count": 1,
+      "mismatch_names": [
+        "pos.position_ids"
+      ],
+      "non_persistent_buffers": 5,
+      "num_hidden_layers": 1,
+      "outcome": "corrupted_buffers",
+      "variant": "single"
+    },
+    {
+      "buffer_kinds": [
+        "inv_freq",
+        "position_ids",
+        "decay"
+      ],
+      "clean_ok": null,
+      "definitive": true,
+      "detected": true,
+      "error_class": null,
+      "error_message": null,
+      "expected_corrupted": true,
+      "fault_mode": "skip_float",
+      "hidden_size": 16,
+      "id": "mut-086",
+      "mismatch_count": 4,
+      "mismatch_names": [
+        "pos.cos_cached",
+        "pos.decay_slope",
+        "pos.inv_freq",
+        "pos.sin_cached"
+      ],
+      "non_persistent_buffers": 5,
+      "num_hidden_layers": 1,
+      "outcome": "corrupted_buffers",
+      "variant": "single"
+    },
+    {
+      "buffer_kinds": [
+        "inv_freq",
+        "position_ids",
+        "decay"
+      ],
+      "clean_ok": null,
+      "definitive": true,
+      "detected": true,
+      "error_class": null,
+      "error_message": null,
+      "expected_corrupted": true,
+      "fault_mode": "only_layer0",
+      "hidden_size": 24,
+      "id": "mut-087",
+      "mismatch_count": 10,
+      "mismatch_names": [
+        "layers.1.unit.cos_cached",
+        "layers.1.unit.decay_slope",
+        "layers.1.unit.inv_freq",
+        "layers.1.unit.position_ids",
+        "layers.1.unit.sin_cached",
+        "layers.2.unit.cos_cached",
+        "layers.2.unit.decay_slope",
+        "layers.2.unit.inv_freq"
+      ],
+      "non_persistent_buffers": 20,
+      "num_hidden_layers": 3,
+      "outcome": "corrupted_buffers",
+      "variant": "flat"
+    },
+    {
+      "buffer_kinds": [
+        "inv_freq",
+        "position_ids",
+        "decay"
+      ],
+      "clean_ok": null,
+      "definitive": true,
+      "detected": true,
+      "error_class": null,
+      "error_message": null,
+      "expected_corrupted": true,
+      "fault_mode": "only_even",
+      "hidden_size": 32,
+      "id": "mut-088",
+      "mismatch_count": 5,
+      "mismatch_names": [
+        "layers.1.unit.cos_cached",
+        "layers.1.unit.decay_slope",
+        "layers.1.unit.inv_freq",
+        "layers.1.unit.position_ids",
+        "layers.1.unit.sin_cached"
+      ],
+      "non_persistent_buffers": 20,
+      "num_hidden_layers": 3,
+      "outcome": "corrupted_buffers",
+      "variant": "flat"
+    },
+    {
+      "buffer_kinds": [
+        "inv_freq",
+        "position_ids",
+        "decay"
+      ],
+      "clean_ok": null,
+      "definitive": true,
+      "detected": true,
+      "error_class": null,
+      "error_message": null,
+      "expected_corrupted": true,
+      "fault_mode": "missing",
+      "hidden_size": 8,
+      "id": "mut-089",
+      "mismatch_count": 10,
+      "mismatch_names": [
+        "left.cos_cached",
+        "left.decay_slope",
+        "left.inv_freq",
+        "left.position_ids",
+        "left.sin_cached",
+        "right.cos_cached",
+        "right.decay_slope",
+        "right.inv_freq"
+      ],
+      "non_persistent_buffers": 10,
+      "num_hidden_layers": 2,
+      "outcome": "corrupted_buffers",
+      "variant": "dual"
+    },
+    {
+      "buffer_kinds": [
+        "inv_freq",
+        "position_ids",
+        "decay"
+      ],
+      "clean_ok": null,
+      "definitive": true,
+      "detected": true,
+      "error_class": null,
+      "error_message": null,
+      "expected_corrupted": true,
+      "fault_mode": "half",
+      "hidden_size": 16,
+      "id": "mut-090",
+      "mismatch_count": 10,
+      "mismatch_names": [
+        "left.cos_cached",
+        "left.decay_slope",
+        "left.inv_freq",
+        "left.position_ids",
+        "left.sin_cached",
+        "right.cos_cached",
+        "right.decay_slope",
+        "right.inv_freq"
+      ],
+      "non_persistent_buffers": 10,
+      "num_hidden_layers": 3,
+      "outcome": "corrupted_buffers",
+      "variant": "dual"
+    },
+    {
+      "buffer_kinds": [
+        "inv_freq",
+        "position_ids",
+        "decay"
+      ],
+      "clean_ok": null,
+      "definitive": true,
+      "detected": true,
+      "error_class": null,
+      "error_message": null,
+      "expected_corrupted": true,
+      "fault_mode": "skip_last",
+      "hidden_size": 24,
+      "id": "mut-091",
+      "mismatch_count": 2,
+      "mismatch_names": [
+        "left.sin_cached",
+        "right.sin_cached"
+      ],
+      "non_persistent_buffers": 10,
+      "num_hidden_layers": 1,
+      "outcome": "corrupted_buffers",
+      "variant": "dual"
+    },
+    {
+      "buffer_kinds": [
+        "inv_freq",
+        "position_ids",
+        "decay"
+      ],
+      "clean_ok": null,
+      "definitive": true,
+      "detected": true,
+      "error_class": null,
+      "error_message": null,
+      "expected_corrupted": true,
+      "fault_mode": "skip_first",
+      "hidden_size": 32,
+      "id": "mut-092",
+      "mismatch_count": 2,
+      "mismatch_names": [
+        "left.cos_cached",
+        "right.cos_cached"
+      ],
+      "non_persistent_buffers": 10,
+      "num_hidden_layers": 2,
+      "outcome": "corrupted_buffers",
+      "variant": "dual"
+    },
+    {
+      "buffer_kinds": [
+        "inv_freq",
+        "position_ids",
+        "decay"
+      ],
+      "clean_ok": null,
+      "definitive": true,
+      "detected": true,
+      "error_class": null,
+      "error_message": null,
+      "expected_corrupted": true,
+      "fault_mode": "skip_int",
+      "hidden_size": 8,
+      "id": "mut-093",
+      "mismatch_count": 2,
+      "mismatch_names": [
+        "left.position_ids",
+        "right.position_ids"
+      ],
+      "non_persistent_buffers": 10,
+      "num_hidden_layers": 3,
+      "outcome": "corrupted_buffers",
+      "variant": "dual"
+    },
+    {
+      "buffer_kinds": [
+        "inv_freq",
+        "position_ids",
+        "decay"
+      ],
+      "clean_ok": null,
+      "definitive": true,
+      "detected": true,
+      "error_class": null,
+      "error_message": null,
+      "expected_corrupted": true,
+      "fault_mode": "skip_float",
+      "hidden_size": 16,
+      "id": "mut-094",
+      "mismatch_count": 8,
+      "mismatch_names": [
+        "left.cos_cached",
+        "left.decay_slope",
+        "left.inv_freq",
+        "left.sin_cached",
+        "right.cos_cached",
+        "right.decay_slope",
+        "right.inv_freq",
+        "right.sin_cached"
+      ],
+      "non_persistent_buffers": 10,
+      "num_hidden_layers": 1,
+      "outcome": "corrupted_buffers",
+      "variant": "dual"
+    },
+    {
+      "buffer_kinds": [
+        "inv_freq",
+        "position_ids",
+        "decay"
+      ],
+      "clean_ok": null,
+      "definitive": true,
+      "detected": true,
+      "error_class": null,
+      "error_message": null,
+      "expected_corrupted": true,
+      "fault_mode": "only_layer0",
+      "hidden_size": 24,
+      "id": "mut-095",
+      "mismatch_count": 5,
+      "mismatch_names": [
+        "right.cos_cached",
+        "right.decay_slope",
+        "right.inv_freq",
+        "right.position_ids",
+        "right.sin_cached"
+      ],
+      "non_persistent_buffers": 10,
+      "num_hidden_layers": 3,
+      "outcome": "corrupted_buffers",
+      "variant": "dual"
+    },
+    {
+      "buffer_kinds": [
+        "inv_freq",
+        "position_ids",
+        "decay"
+      ],
+      "clean_ok": null,
+      "definitive": true,
+      "detected": true,
+      "error_class": null,
+      "error_message": null,
+      "expected_corrupted": true,
+      "fault_mode": "only_even",
+      "hidden_size": 32,
+      "id": "mut-096",
+      "mismatch_count": 5,
+      "mismatch_names": [
+        "right.cos_cached",
+        "right.decay_slope",
+        "right.inv_freq",
+        "right.position_ids",
+        "right.sin_cached"
+      ],
+      "non_persistent_buffers": 10,
+      "num_hidden_layers": 3,
+      "outcome": "corrupted_buffers",
+      "variant": "dual"
+    },
+    {
+      "buffer_kinds": [
+        "inv_freq",
+        "mask",
+        "ints",
+        "constant"
+      ],
+      "clean_ok": null,
+      "definitive": true,
+      "detected": true,
+      "error_class": null,
+      "error_message": null,
+      "expected_corrupted": true,
+      "fault_mode": "missing",
+      "hidden_size": 8,
+      "id": "mut-097",
+      "mismatch_count": 12,
+      "mismatch_names": [
+        "layers.0.unit.causal_mask",
+        "layers.0.unit.cos_cached",
+        "layers.0.unit.inv_freq",
+        "layers.0.unit.scale_vec",
+        "layers.0.unit.sin_cached",
+        "layers.0.unit.slot_ids",
+        "rotary.causal_mask",
+        "rotary.cos_cached"
+      ],
+      "non_persistent_buffers": 12,
+      "num_hidden_layers": 1,
+      "outcome": "corrupted_buffers",
+      "variant": "flat"
+    },
+    {
+      "buffer_kinds": [
+        "inv_freq",
+        "mask",
+        "ints",
+        "constant"
+      ],
+      "clean_ok": null,
+      "definitive": true,
+      "detected": true,
+      "error_class": null,
+      "error_message": null,
+      "expected_corrupted": true,
+      "fault_mode": "half",
+      "hidden_size": 16,
+      "id": "mut-098",
+      "mismatch_count": 18,
+      "mismatch_names": [
+        "layers.0.unit.causal_mask",
+        "layers.0.unit.cos_cached",
+        "layers.0.unit.inv_freq",
+        "layers.0.unit.scale_vec",
+        "layers.0.unit.sin_cached",
+        "layers.0.unit.slot_ids",
+        "layers.1.unit.causal_mask",
+        "layers.1.unit.cos_cached"
+      ],
+      "non_persistent_buffers": 18,
+      "num_hidden_layers": 2,
+      "outcome": "corrupted_buffers",
+      "variant": "flat"
+    },
+    {
+      "buffer_kinds": [
+        "inv_freq",
+        "mask",
+        "ints",
+        "constant"
+      ],
+      "clean_ok": null,
+      "definitive": true,
+      "detected": true,
+      "error_class": null,
+      "error_message": null,
+      "expected_corrupted": true,
+      "fault_mode": "skip_last",
+      "hidden_size": 24,
+      "id": "mut-099",
+      "mismatch_count": 4,
+      "mismatch_names": [
+        "layers.0.unit.slot_ids",
+        "layers.1.unit.slot_ids",
+        "layers.2.unit.slot_ids",
+        "rotary.slot_ids"
+      ],
+      "non_persistent_buffers": 24,
+      "num_hidden_layers": 3,
+      "outcome": "corrupted_buffers",
+      "variant": "flat"
+    },
+    {
+      "buffer_kinds": [
+        "inv_freq",
+        "mask",
+        "ints",
+        "constant"
+      ],
+      "clean_ok": null,
+      "definitive": true,
+      "detected": true,
+      "error_class": null,
+      "error_message": null,
+      "expected_corrupted": true,
+      "fault_mode": "skip_first",
+      "hidden_size": 32,
+      "id": "mut-100",
+      "mismatch_count": 2,
+      "mismatch_names": [
+        "layers.0.unit.causal_mask",
+        "rotary.causal_mask"
+      ],
+      "non_persistent_buffers": 12,
+      "num_hidden_layers": 1,
+      "outcome": "corrupted_buffers",
+      "variant": "flat"
+    },
+    {
+      "buffer_kinds": [
+        "inv_freq",
+        "mask",
+        "ints",
+        "constant"
+      ],
+      "clean_ok": null,
+      "definitive": true,
+      "detected": true,
+      "error_class": null,
+      "error_message": null,
+      "expected_corrupted": true,
+      "fault_mode": "skip_int",
+      "hidden_size": 8,
+      "id": "mut-101",
+      "mismatch_count": 6,
+      "mismatch_names": [
+        "layers.0.unit.causal_mask",
+        "layers.0.unit.slot_ids",
+        "layers.1.unit.causal_mask",
+        "layers.1.unit.slot_ids",
+        "rotary.causal_mask",
+        "rotary.slot_ids"
+      ],
+      "non_persistent_buffers": 18,
+      "num_hidden_layers": 2,
+      "outcome": "corrupted_buffers",
+      "variant": "flat"
+    },
+    {
+      "buffer_kinds": [
+        "inv_freq",
+        "mask",
+        "ints",
+        "constant"
+      ],
+      "clean_ok": null,
+      "definitive": true,
+      "detected": true,
+      "error_class": null,
+      "error_message": null,
+      "expected_corrupted": true,
+      "fault_mode": "skip_float",
+      "hidden_size": 16,
+      "id": "mut-102",
+      "mismatch_count": 16,
+      "mismatch_names": [
+        "layers.0.unit.cos_cached",
+        "layers.0.unit.inv_freq",
+        "layers.0.unit.scale_vec",
+        "layers.0.unit.sin_cached",
+        "layers.1.unit.cos_cached",
+        "layers.1.unit.inv_freq",
+        "layers.1.unit.scale_vec",
+        "layers.1.unit.sin_cached"
+      ],
+      "non_persistent_buffers": 24,
+      "num_hidden_layers": 3,
+      "outcome": "corrupted_buffers",
+      "variant": "flat"
+    },
+    {
+      "buffer_kinds": [
+        "inv_freq",
+        "mask",
+        "ints",
+        "constant"
+      ],
+      "clean_ok": null,
+      "definitive": true,
+      "detected": true,
+      "error_class": null,
+      "error_message": null,
+      "expected_corrupted": true,
+      "fault_mode": "only_layer0",
+      "hidden_size": 24,
+      "id": "mut-103",
+      "mismatch_count": 12,
+      "mismatch_names": [
+        "layers.1.unit.causal_mask",
+        "layers.1.unit.cos_cached",
+        "layers.1.unit.inv_freq",
+        "layers.1.unit.scale_vec",
+        "layers.1.unit.sin_cached",
+        "layers.1.unit.slot_ids",
+        "layers.2.unit.causal_mask",
+        "layers.2.unit.cos_cached"
+      ],
+      "non_persistent_buffers": 24,
+      "num_hidden_layers": 3,
+      "outcome": "corrupted_buffers",
+      "variant": "flat"
+    },
+    {
+      "buffer_kinds": [
+        "inv_freq",
+        "mask",
+        "ints",
+        "constant"
+      ],
+      "clean_ok": null,
+      "definitive": true,
+      "detected": true,
+      "error_class": null,
+      "error_message": null,
+      "expected_corrupted": true,
+      "fault_mode": "only_even",
+      "hidden_size": 32,
+      "id": "mut-104",
+      "mismatch_count": 6,
+      "mismatch_names": [
+        "layers.1.unit.causal_mask",
+        "layers.1.unit.cos_cached",
+        "layers.1.unit.inv_freq",
+        "layers.1.unit.scale_vec",
+        "layers.1.unit.sin_cached",
+        "layers.1.unit.slot_ids"
+      ],
+      "non_persistent_buffers": 24,
+      "num_hidden_layers": 3,
+      "outcome": "corrupted_buffers",
+      "variant": "flat"
+    },
+    {
+      "buffer_kinds": [
+        "inv_freq",
+        "mask",
+        "ints",
+        "constant"
+      ],
+      "clean_ok": null,
+      "definitive": true,
+      "detected": true,
+      "error_class": null,
+      "error_message": null,
+      "expected_corrupted": true,
+      "fault_mode": "missing",
+      "hidden_size": 8,
+      "id": "mut-105",
+      "mismatch_count": 18,
+      "mismatch_names": [
+        "blocks.0.attention.rotary.causal_mask",
+        "blocks.0.attention.rotary.cos_cached",
+        "blocks.0.attention.rotary.inv_freq",
+        "blocks.0.attention.rotary.scale_vec",
+        "blocks.0.attention.rotary.sin_cached",
+        "blocks.0.attention.rotary.slot_ids",
+        "blocks.1.attention.rotary.causal_mask",
+        "blocks.1.attention.rotary.cos_cached"
+      ],
+      "non_persistent_buffers": 18,
+      "num_hidden_layers": 3,
+      "outcome": "corrupted_buffers",
+      "variant": "nested"
+    },
+    {
+      "buffer_kinds": [
+        "inv_freq",
+        "mask",
+        "ints",
+        "constant"
+      ],
+      "clean_ok": null,
+      "definitive": true,
+      "detected": true,
+      "error_class": null,
+      "error_message": null,
+      "expected_corrupted": true,
+      "fault_mode": "half",
+      "hidden_size": 16,
+      "id": "mut-106",
+      "mismatch_count": 6,
+      "mismatch_names": [
+        "blocks.0.attention.rotary.causal_mask",
+        "blocks.0.attention.rotary.cos_cached",
+        "blocks.0.attention.rotary.inv_freq",
+        "blocks.0.attention.rotary.scale_vec",
+        "blocks.0.attention.rotary.sin_cached",
+        "blocks.0.attention.rotary.slot_ids"
+      ],
+      "non_persistent_buffers": 6,
+      "num_hidden_layers": 1,
+      "outcome": "corrupted_buffers",
+      "variant": "nested"
+    },
+    {
+      "buffer_kinds": [
+        "inv_freq",
+        "mask",
+        "ints",
+        "constant"
+      ],
+      "clean_ok": null,
+      "definitive": true,
+      "detected": true,
+      "error_class": null,
+      "error_message": null,
+      "expected_corrupted": true,
+      "fault_mode": "skip_last",
+      "hidden_size": 24,
+      "id": "mut-107",
+      "mismatch_count": 2,
+      "mismatch_names": [
+        "blocks.0.attention.rotary.slot_ids",
+        "blocks.1.attention.rotary.slot_ids"
+      ],
+      "non_persistent_buffers": 12,
+      "num_hidden_layers": 2,
+      "outcome": "corrupted_buffers",
+      "variant": "nested"
+    },
+    {
+      "buffer_kinds": [
+        "inv_freq",
+        "mask",
+        "ints",
+        "constant"
+      ],
+      "clean_ok": null,
+      "definitive": true,
+      "detected": true,
+      "error_class": null,
+      "error_message": null,
+      "expected_corrupted": true,
+      "fault_mode": "skip_first",
+      "hidden_size": 32,
+      "id": "mut-108",
+      "mismatch_count": 3,
+      "mismatch_names": [
+        "blocks.0.attention.rotary.causal_mask",
+        "blocks.1.attention.rotary.causal_mask",
+        "blocks.2.attention.rotary.causal_mask"
+      ],
+      "non_persistent_buffers": 18,
+      "num_hidden_layers": 3,
+      "outcome": "corrupted_buffers",
+      "variant": "nested"
+    }
+  ],
+  "schema": 1
+}

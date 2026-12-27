@@ -1,0 +1,63 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "coldbuffer"
+version = "0.1.0"
+description = "Find Hugging Face Hub remote-code models whose non-persistent buffers Transformers 5 leaves uninitialized, and generate an _init_weights patch"
+readme = "README.md"
+requires-python = ">=3.12"
+license = "Apache-2.0"
+authors = [{ name = "openbenchwork" }]
+keywords = ["huggingface", "transformers", "pytorch", "buffers", "remote-code"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.12",
+  "License :: OSI Approved :: Apache Software License",
+  "Operating System :: OS Independent",
+]
+dependencies = []
+
+[project.scripts]
+coldbuffer = "coldbuffer.cli:main"
+
+[dependency-groups]
+dev = [
+  "pytest==9.2.0",
+  "ruff==0.17.8",
+  "torch==2.9.1+cpu",
+  "transformers==5.27.1",
+  "safetensors==0.8.0",
+  "einops==0.8.1",
+]
+
+[tool.uv]
+default-groups = ["dev"]
+
+[tool.uv.sources]
+torch = { index = "pytorch-cpu" }
+
+[[tool.uv.index]]
+name = "pytorch-cpu"
+url = "https://download.pytorch.org/whl/cpu"
+explicit = true
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/coldbuffer"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+markers = [
+  "live: requires the Docker runner image and/or network access to the Hugging Face Hub",
+]
+addopts = "-ra"
+
+[tool.ruff]
+line-length = 120
+target-version = "py312"
+extend-exclude = [".runtime", ".venv", "dist", "build"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I"]
+ignore = ["E501"]

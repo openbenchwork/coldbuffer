@@ -1,0 +1,53 @@
+name: ci
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  offline:
+    name: offline (unit/functional + gate freshness)
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install uv (pinned)
+        run: python -m pip install --upgrade pip uv==0.11.32
+      - name: Install pinned dev environment (torch CPU index from uv.lock)
+        run: uv sync --frozen
+      - name: Ruff lint
+        run: uv run ruff check .
+      - name: Offline tests (no Docker, no network)
+        run: uv run pytest -m "not live" -q
+      - name: Gate freshness against checked-in evidence
+        run: uv run python experiments/check_gate.py --verify-fresh
+
+  live:
+    name: live (Docker runner + cited Hub repros + controls + mutations)
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install uv (pinned)
+        run: python -m pip install --upgrade pip uv==0.11.32
+      - name: Install pinned dev environment
+        run: uv sync --frozen
+      - name: Build pinned runner Docker image
+        run: docker build -f docker/Dockerfile -t coldbuffer-runner:tf5.27.1-torch2.9.1 .
+      - name: Live tests (Docker container scans + gte Hub fixture)
+        run: uv run pytest -m live -q
+      - name: Bounded live smoke (5 cited repos + native controls + 16 injected faults)
+        run: uv run python experiments/live_smoke.py --runtime .runtime/ci_live --workers 4
+      - name: Show gate result
+        run: uv run python experiments/check_gate.py --verify-fresh

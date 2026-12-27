@@ -1,0 +1,40 @@
+{
+  "file_count": 6,
+  "files": [
+    {
+      "bytes": 564,
+      "path": "fixtures/tiny_remote_clean/config.json",
+      "sha256": "ecb96f080dee4adaf3c25a1d7920174b9940d7a10feacb66753c54b2ef9640e9"
+    },
+    {
+      "bytes": 952,
+      "path": "fixtures/tiny_remote_clean/configuration_cb.py",
+      "sha256": "e0709bc2a033855fde91bd5f09a502b36d1e96230c04d6e7936b2b1c02a111b3"
+    },
+    {
+      "bytes": 8440,
+      "path": "fixtures/tiny_remote_clean/modeling_cb.py",
+      "sha256": "b1e3d946b59bdecabe0c5f0e96f8fc2044542eb4d3e6aedb67e54f8b6bbd4459"
+    },
+    {
+      "bytes": 563,
+      "path": "fixtures/tiny_remote_missing/config.json",
+      "sha256": "b5f19d966d6780a73d4a4cc5b0f1a655f8af3610f2f2dfe2f4a660040df67c66"
+    },
+    {
+      "bytes": 952,
+      "path": "fixtures/tiny_remote_missing/configuration_cb.py",
+      "sha256": "e0709bc2a033855fde91bd5f09a502b36d1e96230c04d6e7936b2b1c02a111b3"
+    },
+    {
+      "bytes": 8440,
+      "path": "fixtures/tiny_remote_missing/modeling_cb.py",
+      "sha256": "b1e3d946b59bdecabe0c5f0e96f8fc2044542eb4d3e6aedb67e54f8b6bbd4459"
+    }
+  ],
+  "fixtures_root": "fixtures",
+  "limit_bytes": 5242880,
+  "schema": 1,
+  "total_bytes": 19911,
+  "within_limit": true
+}
